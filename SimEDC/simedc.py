@@ -363,7 +363,7 @@ def get_output(result_simulation, total_iterations, num_stripes, code_n):
     print("*************** Result ***************")
     print("num_zeroes = %d" % samples.get_num_zeroes())
     print("PDL = %e" % mean)
-    print("RE ="), "{0:.1f}%".format(relative_error)
+    print("RE = {0:.1f}%".format(relative_error))
     #print("NOMDL (bytes/byte) = %.12f") % NOMDL
     print("NOMDL (bytes/byte) = %e" % NOMDL)
     #print("BR = %.12f") % avg_br

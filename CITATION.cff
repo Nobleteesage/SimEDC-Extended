@@ -41,9 +41,9 @@ references:
         given-names: "Patrick P. C."
     title: "SimEDC: A Simulator for the Reliability Analysis of Erasure-Coded Data Centers"
     journal: "IEEE Transactions on Parallel and Distributed Systems"
-    volume: 31
-    issue: 4
-    start: 905
-    end: 918
-    year: 2020
-    doi: "10.1109/TPDS.2019.2946838"
+    volume: 30
+    issue: 12
+    start: 2836
+    end: 2848
+    year: 2019
+    doi: "10.1109/TPDS.2019.2921551"

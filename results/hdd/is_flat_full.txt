@@ -1,0 +1,1633 @@
+nohup: ignoring input
+
+*********** Configuration ***********
+total_iterations = 400
+num_processes = 4
+mission_time(hours) = 87600
+rseed_plus = 10
+num_racks = 32
+nodes_per_rack = 32
+disks_per_node = 1
+capacity_per_disk = 1048576
+chunk_size(MiB) = 256
+num_stripes = 349524
+code_type = Reed-Solomon Codes
+code_n = 9
+code_k = 6
+total_capacity (PiB) = 1.000000
+usage_ratio = 0.749997
+place_type = FLAT
+chunk_rack_config = None
+network_setting =
+Simulation type = uniformization_balanced_failure_biasing
+is_fb_prob = 0.500, is_beta = 0.095
+***************************************
+
+2026-12-04 19:57:53,542 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 0, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 19:57:56,173 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 0, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 19:57:57,761 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 0, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 19:58:12,912 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 0, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 19:58:18,760 - lib.is_simulation - INFO - avg_failure_rate = 0.016231
+2026-12-04 19:58:18,760 - lib.is_simulation - INFO - avg_repair_rate = 0.095469
+2026-12-04 19:58:37,876 - lib.is_simulation - INFO - avg_failure_rate = 0.015786
+2026-12-04 19:58:37,876 - lib.is_simulation - INFO - avg_repair_rate = 0.095274
+2026-12-04 19:58:38,082 - lib.is_simulation - INFO - avg_failure_rate = 0.016231
+2026-12-04 19:58:38,082 - lib.is_simulation - INFO - avg_repair_rate = 0.095043
+2026-12-04 19:58:47,060 - lib.is_simulation - INFO - avg_failure_rate = 0.016795
+2026-12-04 19:58:47,192 - lib.is_simulation - INFO - avg_repair_rate = 0.095235
+2026-12-04 19:59:49,692 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 1, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 19:59:56,221 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 1, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:00:00,915 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 1, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:00:32,284 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 1, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:00:42,148 - lib.is_simulation - INFO - avg_failure_rate = 0.016324
+2026-12-04 20:00:42,148 - lib.is_simulation - INFO - avg_repair_rate = 0.095716
+2026-12-04 20:01:05,024 - lib.is_simulation - INFO - avg_failure_rate = 0.016360
+2026-12-04 20:01:05,024 - lib.is_simulation - INFO - avg_repair_rate = 0.095522
+2026-12-04 20:01:24,882 - lib.is_simulation - INFO - avg_failure_rate = 0.015048
+2026-12-04 20:01:24,882 - lib.is_simulation - INFO - avg_repair_rate = 0.095564
+2026-12-04 20:01:40,535 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 2, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:02:05,321 - lib.is_simulation - INFO - avg_failure_rate = 0.015063
+2026-12-04 20:02:05,321 - lib.is_simulation - INFO - avg_repair_rate = 0.095168
+2026-12-04 20:02:07,632 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 2, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:02:17,795 - lib.is_simulation - INFO - avg_failure_rate = 0.015836
+2026-12-04 20:02:17,795 - lib.is_simulation - INFO - avg_repair_rate = 0.095466
+2026-12-04 20:02:45,589 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 2, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:02:50,559 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 2, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:03:01,650 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 3, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:03:36,794 - lib.is_simulation - INFO - avg_failure_rate = 0.016050
+2026-12-04 20:03:36,794 - lib.is_simulation - INFO - avg_repair_rate = 0.095292
+2026-12-04 20:03:44,588 - lib.is_simulation - INFO - avg_failure_rate = 0.015544
+2026-12-04 20:03:44,589 - lib.is_simulation - INFO - avg_repair_rate = 0.096220
+2026-12-04 20:04:21,410 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 3, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:04:27,231 - lib.is_simulation - INFO - avg_failure_rate = 0.016018
+2026-12-04 20:04:27,628 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 3, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:04:27,712 - lib.is_simulation - INFO - avg_repair_rate = 0.096316
+2026-12-04 20:04:37,429 - lib.is_simulation - INFO - avg_failure_rate = 0.016725
+2026-12-04 20:04:39,698 - lib.is_simulation - INFO - avg_repair_rate = 0.095081
+2026-12-04 20:05:07,678 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 3, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:05:27,239 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 4, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:05:41,842 - lib.is_simulation - INFO - avg_failure_rate = 0.016835
+2026-12-04 20:05:41,842 - lib.is_simulation - INFO - avg_repair_rate = 0.095828
+2026-12-04 20:06:07,519 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 4, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:06:08,943 - lib.is_simulation - INFO - avg_failure_rate = 0.015889
+2026-12-04 20:06:08,943 - lib.is_simulation - INFO - avg_repair_rate = 0.095272
+2026-12-04 20:06:30,148 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 4, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:06:52,015 - lib.is_simulation - INFO - avg_failure_rate = 0.017513
+2026-12-04 20:06:52,016 - lib.is_simulation - INFO - avg_repair_rate = 0.095215
+2026-12-04 20:07:01,457 - lib.is_simulation - INFO - avg_failure_rate = 0.016774
+2026-12-04 20:07:01,457 - lib.is_simulation - INFO - avg_repair_rate = 0.095117
+2026-12-04 20:07:14,965 - lib.is_simulation - INFO - avg_failure_rate = 0.017205
+2026-12-04 20:07:14,966 - lib.is_simulation - INFO - avg_repair_rate = 0.095746
+2026-12-04 20:07:20,484 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 4, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:07:28,459 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 5, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:07:47,438 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 5, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:08:05,185 - lib.is_simulation - INFO - avg_failure_rate = 0.016852
+2026-12-04 20:08:05,185 - lib.is_simulation - INFO - avg_repair_rate = 0.095072
+2026-12-04 20:08:26,323 - lib.is_simulation - INFO - avg_failure_rate = 0.016917
+2026-12-04 20:08:26,323 - lib.is_simulation - INFO - avg_repair_rate = 0.095826
+2026-12-04 20:08:29,422 - lib.is_simulation - INFO - avg_failure_rate = 0.016217
+2026-12-04 20:08:29,423 - lib.is_simulation - INFO - avg_repair_rate = 0.095271
+2026-12-04 20:08:46,807 - lib.is_simulation - INFO - avg_failure_rate = 0.015242
+2026-12-04 20:08:46,808 - lib.is_simulation - INFO - avg_repair_rate = 0.095903
+2026-12-04 20:08:49,349 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 5, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:09:05,548 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 6, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:09:06,341 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 6, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:09:27,267 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 5, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:10:26,456 - lib.is_simulation - INFO - avg_failure_rate = 0.016272
+2026-12-04 20:10:26,456 - lib.is_simulation - INFO - avg_repair_rate = 0.094739
+2026-12-04 20:10:29,733 - lib.is_simulation - INFO - avg_failure_rate = 0.016822
+2026-12-04 20:10:29,733 - lib.is_simulation - INFO - avg_repair_rate = 0.095440
+2026-12-04 20:10:55,178 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 7, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:10:55,254 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 6, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:11:06,777 - lib.is_simulation - INFO - avg_failure_rate = 0.016204
+2026-12-04 20:11:06,778 - lib.is_simulation - INFO - avg_repair_rate = 0.095028
+2026-12-04 20:11:09,634 - lib.is_simulation - INFO - avg_failure_rate = 0.017019
+2026-12-04 20:11:09,634 - lib.is_simulation - INFO - avg_repair_rate = 0.095089
+2026-12-04 20:11:36,718 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 7, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:11:44,066 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 6, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:12:05,187 - lib.is_simulation - INFO - avg_failure_rate = 0.017088
+2026-12-04 20:12:05,187 - lib.is_simulation - INFO - avg_repair_rate = 0.095235
+2026-12-04 20:12:33,862 - lib.is_simulation - INFO - avg_failure_rate = 0.015613
+2026-12-04 20:12:33,862 - lib.is_simulation - INFO - avg_repair_rate = 0.095559
+2026-12-04 20:12:36,001 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 8, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:12:44,417 - lib.is_simulation - INFO - avg_failure_rate = 0.015646
+2026-12-04 20:12:44,417 - lib.is_simulation - INFO - avg_repair_rate = 0.095101
+2026-12-04 20:12:47,664 - lib.is_simulation - INFO - avg_failure_rate = 0.016180
+2026-12-04 20:12:47,664 - lib.is_simulation - INFO - avg_repair_rate = 0.095239
+2026-12-04 20:13:03,714 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 7, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:13:17,368 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 7, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:13:18,142 - lib.is_simulation - INFO - avg_failure_rate = 0.015719
+2026-12-04 20:13:18,142 - lib.is_simulation - INFO - avg_repair_rate = 0.094589
+2026-12-04 20:13:25,039 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 8, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:13:49,321 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 9, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:13:51,784 - lib.is_simulation - INFO - avg_failure_rate = 0.016846
+2026-12-04 20:13:51,784 - lib.is_simulation - INFO - avg_repair_rate = 0.095575
+2026-12-04 20:14:16,029 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 8, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:14:29,057 - lib.is_simulation - INFO - avg_failure_rate = 0.016355
+2026-12-04 20:14:29,057 - lib.is_simulation - INFO - avg_repair_rate = 0.095680
+2026-12-04 20:14:48,063 - lib.is_simulation - INFO - avg_failure_rate = 0.016197
+2026-12-04 20:14:48,063 - lib.is_simulation - INFO - avg_repair_rate = 0.095952
+2026-12-04 20:14:53,995 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 9, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:15:01,126 - lib.is_simulation - INFO - avg_failure_rate = 0.015649
+2026-12-04 20:15:01,127 - lib.is_simulation - INFO - avg_repair_rate = 0.095614
+2026-12-04 20:15:11,553 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 8, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:15:29,833 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 10, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:15:32,341 - lib.is_simulation - INFO - avg_failure_rate = 0.016644
+2026-12-04 20:15:32,341 - lib.is_simulation - INFO - avg_repair_rate = 0.095912
+2026-12-04 20:15:56,454 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 9, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:16:11,340 - lib.is_simulation - INFO - avg_failure_rate = 0.017298
+2026-12-04 20:16:11,340 - lib.is_simulation - INFO - avg_repair_rate = 0.094514
+2026-12-04 20:16:35,698 - lib.is_simulation - INFO - avg_failure_rate = 0.014768
+2026-12-04 20:16:35,698 - lib.is_simulation - INFO - avg_repair_rate = 0.095460
+2026-12-04 20:16:39,286 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 9, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:16:41,567 - lib.is_simulation - INFO - avg_failure_rate = 0.015590
+2026-12-04 20:16:41,568 - lib.is_simulation - INFO - avg_repair_rate = 0.095740
+2026-12-04 20:16:52,520 - lib.is_simulation - INFO - avg_failure_rate = 0.015797
+2026-12-04 20:16:54,868 - lib.is_simulation - INFO - avg_repair_rate = 0.095678
+2026-12-04 20:17:01,172 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 10, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:17:06,966 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 11, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:17:20,421 - lib.is_simulation - INFO - avg_failure_rate = 0.017320
+2026-12-04 20:17:20,421 - lib.is_simulation - INFO - avg_repair_rate = 0.095705
+2026-12-04 20:17:23,406 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 10, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:17:46,952 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 10, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:17:51,704 - lib.is_simulation - INFO - avg_failure_rate = 0.015720
+2026-12-04 20:17:51,704 - lib.is_simulation - INFO - avg_repair_rate = 0.094625
+2026-12-04 20:18:09,433 - lib.is_simulation - INFO - avg_failure_rate = 0.015933
+2026-12-04 20:18:09,433 - lib.is_simulation - INFO - avg_repair_rate = 0.094404
+2026-12-04 20:18:18,828 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 11, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:18:26,687 - lib.is_simulation - INFO - avg_failure_rate = 0.015301
+2026-12-04 20:18:26,688 - lib.is_simulation - INFO - avg_repair_rate = 0.095232
+2026-12-04 20:18:36,396 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 12, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:18:53,869 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 11, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:18:54,684 - lib.is_simulation - INFO - avg_failure_rate = 0.016426
+2026-12-04 20:18:54,685 - lib.is_simulation - INFO - avg_repair_rate = 0.095792
+2026-12-04 20:18:56,096 - lib.is_simulation - INFO - avg_failure_rate = 0.015406
+2026-12-04 20:18:56,096 - lib.is_simulation - INFO - avg_repair_rate = 0.095109
+2026-12-04 20:19:19,582 - lib.is_simulation - INFO - avg_failure_rate = 0.017236
+2026-12-04 20:19:19,582 - lib.is_simulation - INFO - avg_repair_rate = 0.095397
+2026-12-04 20:19:19,928 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 12, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:19:21,149 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 11, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:19:49,032 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 13, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:20:13,590 - lib.is_simulation - INFO - avg_failure_rate = 0.016860
+2026-12-04 20:20:13,590 - lib.is_simulation - INFO - avg_repair_rate = 0.094534
+2026-12-04 20:20:34,210 - lib.is_simulation - INFO - avg_failure_rate = 0.016131
+2026-12-04 20:20:34,210 - lib.is_simulation - INFO - avg_repair_rate = 0.095811
+2026-12-04 20:20:34,806 - lib.is_simulation - INFO - avg_failure_rate = 0.015650
+2026-12-04 20:20:34,806 - lib.is_simulation - INFO - avg_repair_rate = 0.096082
+2026-12-04 20:20:42,979 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 12, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:20:58,040 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 12, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:21:04,244 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 13, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:21:28,848 - lib.is_simulation - INFO - avg_failure_rate = 0.015710
+2026-12-04 20:21:28,848 - lib.is_simulation - INFO - avg_repair_rate = 0.095272
+2026-12-04 20:21:43,891 - lib.is_simulation - INFO - avg_failure_rate = 0.017310
+2026-12-04 20:21:43,891 - lib.is_simulation - INFO - avg_repair_rate = 0.096136
+2026-12-04 20:21:48,339 - lib.is_simulation - INFO - avg_failure_rate = 0.015806
+2026-12-04 20:21:48,339 - lib.is_simulation - INFO - avg_repair_rate = 0.095532
+2026-12-04 20:22:02,013 - lib.is_simulation - INFO - avg_failure_rate = 0.015881
+2026-12-04 20:22:02,106 - lib.is_simulation - INFO - avg_repair_rate = 0.095134
+2026-12-04 20:22:07,561 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 14, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:22:16,858 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 14, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:22:24,042 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 13, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:22:33,357 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 13, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:23:07,328 - lib.is_simulation - INFO - avg_failure_rate = 0.016130
+2026-12-04 20:23:07,328 - lib.is_simulation - INFO - avg_repair_rate = 0.094875
+2026-12-04 20:23:28,164 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 14, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:23:29,171 - lib.is_simulation - INFO - avg_failure_rate = 0.017390
+2026-12-04 20:23:29,171 - lib.is_simulation - INFO - avg_repair_rate = 0.095926
+2026-12-04 20:23:37,470 - lib.is_simulation - INFO - avg_failure_rate = 0.016350
+2026-12-04 20:23:37,471 - lib.is_simulation - INFO - avg_repair_rate = 0.095317
+2026-12-04 20:24:02,425 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 15, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:24:04,028 - lib.is_simulation - INFO - avg_failure_rate = 0.016936
+2026-12-04 20:24:04,028 - lib.is_simulation - INFO - avg_repair_rate = 0.096491
+2026-12-04 20:24:04,967 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 15, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:24:25,631 - lib.is_simulation - INFO - avg_failure_rate = 0.015919
+2026-12-04 20:24:25,631 - lib.is_simulation - INFO - avg_repair_rate = 0.095232
+2026-12-04 20:24:31,684 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 14, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:24:40,562 - lib.is_simulation - INFO - avg_failure_rate = 0.015187
+2026-12-04 20:24:40,562 - lib.is_simulation - INFO - avg_repair_rate = 0.095109
+2026-12-04 20:24:51,202 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 16, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:25:08,542 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 15, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:25:17,797 - lib.is_simulation - INFO - avg_failure_rate = 0.017213
+2026-12-04 20:25:17,836 - lib.is_simulation - INFO - avg_repair_rate = 0.096056
+2026-12-04 20:25:32,644 - lib.is_simulation - INFO - avg_failure_rate = 0.016569
+2026-12-04 20:25:32,645 - lib.is_simulation - INFO - avg_repair_rate = 0.094604
+2026-12-04 20:25:46,446 - lib.is_simulation - INFO - avg_failure_rate = 0.016884
+2026-12-04 20:25:46,446 - lib.is_simulation - INFO - avg_repair_rate = 0.096189
+2026-12-04 20:25:49,213 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 15, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:26:15,103 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 16, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:26:29,394 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 17, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:26:40,339 - lib.is_simulation - INFO - avg_failure_rate = 0.016326
+2026-12-04 20:26:40,339 - lib.is_simulation - INFO - avg_repair_rate = 0.095548
+2026-12-04 20:27:01,950 - lib.is_simulation - INFO - avg_failure_rate = 0.016151
+2026-12-04 20:27:01,950 - lib.is_simulation - INFO - avg_repair_rate = 0.095203
+2026-12-04 20:27:19,145 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 16, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:27:37,027 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 16, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:27:44,224 - lib.is_simulation - INFO - avg_failure_rate = 0.015986
+2026-12-04 20:27:44,224 - lib.is_simulation - INFO - avg_repair_rate = 0.095349
+2026-12-04 20:27:58,767 - lib.is_simulation - INFO - avg_failure_rate = 0.017140
+2026-12-04 20:27:58,767 - lib.is_simulation - INFO - avg_repair_rate = 0.095388
+2026-12-04 20:28:05,953 - lib.is_simulation - INFO - avg_failure_rate = 0.016478
+2026-12-04 20:28:05,953 - lib.is_simulation - INFO - avg_repair_rate = 0.095117
+2026-12-04 20:28:24,075 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 18, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:28:34,441 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 17, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:28:39,434 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 17, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:29:06,089 - lib.is_simulation - INFO - avg_failure_rate = 0.015436
+2026-12-04 20:29:06,090 - lib.is_simulation - INFO - avg_repair_rate = 0.096477
+2026-12-04 20:29:10,156 - lib.is_simulation - INFO - avg_failure_rate = 0.017058
+2026-12-04 20:29:10,156 - lib.is_simulation - INFO - avg_repair_rate = 0.095425
+2026-12-04 20:29:34,502 - lib.is_simulation - INFO - avg_failure_rate = 0.016095
+2026-12-04 20:29:34,502 - lib.is_simulation - INFO - avg_repair_rate = 0.095198
+2026-12-04 20:29:39,220 - lib.is_simulation - INFO - avg_failure_rate = 0.016026
+2026-12-04 20:29:39,220 - lib.is_simulation - INFO - avg_repair_rate = 0.095633
+2026-12-04 20:29:42,371 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 18, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:29:44,316 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 17, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:30:05,853 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 18, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:30:14,191 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 19, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:31:00,592 - lib.is_simulation - INFO - avg_failure_rate = 0.016252
+2026-12-04 20:31:02,060 - lib.is_simulation - INFO - avg_repair_rate = 0.095805
+2026-12-04 20:31:15,055 - lib.is_simulation - INFO - avg_failure_rate = 0.016116
+2026-12-04 20:31:15,055 - lib.is_simulation - INFO - avg_repair_rate = 0.095917
+2026-12-04 20:31:18,734 - lib.is_simulation - INFO - avg_failure_rate = 0.016519
+2026-12-04 20:31:20,540 - lib.is_simulation - INFO - avg_repair_rate = 0.095263
+2026-12-04 20:31:40,150 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 18, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:31:42,462 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 19, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:31:48,073 - lib.is_simulation - INFO - avg_failure_rate = 0.017809
+2026-12-04 20:31:48,073 - lib.is_simulation - INFO - avg_repair_rate = 0.095692
+2026-12-04 20:31:58,355 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 19, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:32:25,258 - lib.is_simulation - INFO - avg_failure_rate = 0.016156
+2026-12-04 20:32:25,259 - lib.is_simulation - INFO - avg_repair_rate = 0.095907
+2026-12-04 20:32:26,141 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 20, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:32:56,095 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 20, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:33:05,394 - lib.is_simulation - INFO - avg_failure_rate = 0.016833
+2026-12-04 20:33:05,394 - lib.is_simulation - INFO - avg_repair_rate = 0.095832
+2026-12-04 20:33:15,622 - lib.is_simulation - INFO - avg_failure_rate = 0.016416
+2026-12-04 20:33:15,622 - lib.is_simulation - INFO - avg_repair_rate = 0.095421
+2026-12-04 20:33:16,823 - lib.is_simulation - INFO - avg_failure_rate = 0.016524
+2026-12-04 20:33:16,823 - lib.is_simulation - INFO - avg_repair_rate = 0.095878
+2026-12-04 20:33:40,575 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 19, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:33:52,170 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 20, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:33:58,149 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 21, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:34:03,611 - lib.is_simulation - INFO - avg_failure_rate = 0.015449
+2026-12-04 20:34:04,147 - lib.is_simulation - INFO - avg_repair_rate = 0.095540
+2026-12-04 20:34:42,219 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 21, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:35:00,453 - lib.is_simulation - INFO - avg_failure_rate = 0.016765
+2026-12-04 20:35:00,454 - lib.is_simulation - INFO - avg_repair_rate = 0.095584
+2026-12-04 20:35:09,519 - lib.is_simulation - INFO - avg_failure_rate = 0.015001
+2026-12-04 20:35:09,519 - lib.is_simulation - INFO - avg_repair_rate = 0.095688
+2026-12-04 20:35:27,580 - lib.is_simulation - INFO - avg_failure_rate = 0.016059
+2026-12-04 20:35:27,581 - lib.is_simulation - INFO - avg_repair_rate = 0.095469
+2026-12-04 20:35:32,193 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 22, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:35:36,993 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 20, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:35:53,059 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 21, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:36:08,504 - lib.is_simulation - INFO - avg_failure_rate = 0.017816
+2026-12-04 20:36:08,504 - lib.is_simulation - INFO - avg_repair_rate = 0.095145
+2026-12-04 20:36:21,687 - lib.is_simulation - INFO - avg_failure_rate = 0.015881
+2026-12-04 20:36:21,687 - lib.is_simulation - INFO - avg_repair_rate = 0.095109
+2026-12-04 20:36:43,348 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 22, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:37:04,036 - lib.is_simulation - INFO - avg_failure_rate = 0.015383
+2026-12-04 20:37:04,037 - lib.is_simulation - INFO - avg_repair_rate = 0.095769
+2026-12-04 20:37:04,078 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 21, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:37:39,620 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 23, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:37:44,759 - lib.is_simulation - INFO - avg_failure_rate = 0.016994
+2026-12-04 20:37:44,759 - lib.is_simulation - INFO - avg_repair_rate = 0.095733
+2026-12-04 20:38:17,043 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 22, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:38:22,502 - lib.is_simulation - INFO - avg_failure_rate = 0.016424
+2026-12-04 20:38:22,502 - lib.is_simulation - INFO - avg_repair_rate = 0.095292
+2026-12-04 20:38:28,598 - lib.is_simulation - INFO - avg_failure_rate = 0.015721
+2026-12-04 20:38:28,598 - lib.is_simulation - INFO - avg_repair_rate = 0.095613
+2026-12-04 20:38:33,490 - lib.is_simulation - INFO - avg_failure_rate = 0.015617
+2026-12-04 20:38:33,491 - lib.is_simulation - INFO - avg_repair_rate = 0.095251
+2026-12-04 20:39:13,899 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 23, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:39:17,513 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 24, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:39:17,995 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 22, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:39:44,116 - lib.is_simulation - INFO - avg_failure_rate = 0.015492
+2026-12-04 20:39:44,116 - lib.is_simulation - INFO - avg_repair_rate = 0.095999
+2026-12-04 20:40:05,895 - lib.is_simulation - INFO - avg_failure_rate = 0.015731
+2026-12-04 20:40:05,896 - lib.is_simulation - INFO - avg_repair_rate = 0.094860
+2026-12-04 20:40:07,515 - lib.is_simulation - INFO - avg_failure_rate = 0.016721
+2026-12-04 20:40:07,515 - lib.is_simulation - INFO - avg_repair_rate = 0.095098
+2026-12-04 20:40:08,544 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 23, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:40:32,131 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 25, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:40:38,598 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 24, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:40:55,660 - lib.is_simulation - INFO - avg_failure_rate = 0.017135
+2026-12-04 20:40:55,660 - lib.is_simulation - INFO - avg_repair_rate = 0.094701
+2026-12-04 20:41:03,617 - lib.is_simulation - INFO - avg_failure_rate = 0.016587
+2026-12-04 20:41:03,618 - lib.is_simulation - INFO - avg_repair_rate = 0.095969
+2026-12-04 20:41:22,972 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 23, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:41:39,211 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 24, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:41:41,665 - lib.is_simulation - INFO - avg_failure_rate = 0.016243
+2026-12-04 20:41:41,665 - lib.is_simulation - INFO - avg_repair_rate = 0.095946
+2026-12-04 20:41:53,240 - lib.is_simulation - INFO - avg_failure_rate = 0.015556
+2026-12-04 20:41:53,241 - lib.is_simulation - INFO - avg_repair_rate = 0.095419
+2026-12-04 20:42:05,065 - lib.is_simulation - INFO - avg_failure_rate = 0.016230
+2026-12-04 20:42:05,066 - lib.is_simulation - INFO - avg_repair_rate = 0.095917
+2026-12-04 20:42:12,196 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 25, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:42:27,057 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 26, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:42:36,116 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 25, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:42:42,133 - lib.is_simulation - INFO - avg_failure_rate = 0.016060
+2026-12-04 20:42:42,153 - lib.is_simulation - INFO - avg_repair_rate = 0.095249
+2026-12-04 20:43:12,419 - lib.is_simulation - INFO - avg_failure_rate = 0.015628
+2026-12-04 20:43:12,419 - lib.is_simulation - INFO - avg_repair_rate = 0.095301
+2026-12-04 20:43:14,433 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 24, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:43:15,641 - lib.is_simulation - INFO - avg_failure_rate = 0.015850
+2026-12-04 20:43:15,641 - lib.is_simulation - INFO - avg_repair_rate = 0.095390
+2026-12-04 20:43:36,066 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 27, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:43:40,117 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 26, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:43:46,905 - lib.is_simulation - INFO - avg_failure_rate = 0.016085
+2026-12-04 20:43:46,905 - lib.is_simulation - INFO - avg_repair_rate = 0.095525
+2026-12-04 20:44:12,777 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 26, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:44:18,550 - lib.is_simulation - INFO - avg_failure_rate = 0.015316
+2026-12-04 20:44:18,550 - lib.is_simulation - INFO - avg_repair_rate = 0.095583
+2026-12-04 20:44:27,941 - lib.is_simulation - INFO - avg_failure_rate = 0.015719
+2026-12-04 20:44:29,233 - lib.is_simulation - INFO - avg_repair_rate = 0.095601
+2026-12-04 20:44:40,196 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 27, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:44:42,930 - lib.is_simulation - INFO - avg_failure_rate = 0.016876
+2026-12-04 20:44:42,930 - lib.is_simulation - INFO - avg_repair_rate = 0.095088
+2026-12-04 20:44:56,129 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 25, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:45:08,490 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 28, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:45:43,621 - lib.is_simulation - INFO - avg_failure_rate = 0.016996
+2026-12-04 20:45:43,621 - lib.is_simulation - INFO - avg_repair_rate = 0.096317
+2026-12-04 20:45:52,592 - lib.is_simulation - INFO - avg_failure_rate = 0.015327
+2026-12-04 20:45:52,592 - lib.is_simulation - INFO - avg_repair_rate = 0.095617
+2026-12-04 20:46:14,419 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 27, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:46:23,168 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 28, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:46:27,035 - lib.is_simulation - INFO - avg_failure_rate = 0.017020
+2026-12-04 20:46:27,035 - lib.is_simulation - INFO - avg_repair_rate = 0.094393
+2026-12-04 20:46:54,936 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 29, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:46:58,711 - lib.is_simulation - INFO - avg_failure_rate = 0.017290
+2026-12-04 20:46:58,711 - lib.is_simulation - INFO - avg_repair_rate = 0.096136
+2026-12-04 20:47:03,636 - lib.is_simulation - INFO - avg_failure_rate = 0.015619
+2026-12-04 20:47:04,519 - lib.is_simulation - INFO - avg_repair_rate = 0.095543
+2026-12-04 20:47:23,242 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 26, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:47:32,808 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 28, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:47:50,182 - lib.is_simulation - INFO - avg_failure_rate = 0.017676
+2026-12-04 20:47:50,182 - lib.is_simulation - INFO - avg_repair_rate = 0.095200
+2026-12-04 20:47:56,379 - lib.is_simulation - INFO - avg_failure_rate = 0.015159
+2026-12-04 20:47:56,380 - lib.is_simulation - INFO - avg_repair_rate = 0.095864
+2026-12-04 20:48:10,457 - lib.is_simulation - INFO - avg_failure_rate = 0.015101
+2026-12-04 20:48:10,596 - lib.is_simulation - INFO - avg_repair_rate = 0.095562
+2026-12-04 20:48:21,028 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 29, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:48:37,028 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 30, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:48:41,562 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 27, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:49:21,916 - lib.is_simulation - INFO - avg_failure_rate = 0.016194
+2026-12-04 20:49:21,916 - lib.is_simulation - INFO - avg_repair_rate = 0.096115
+2026-12-04 20:49:26,955 - lib.is_simulation - INFO - avg_failure_rate = 0.016913
+2026-12-04 20:49:26,956 - lib.is_simulation - INFO - avg_repair_rate = 0.094592
+2026-12-04 20:49:38,116 - lib.is_simulation - INFO - avg_failure_rate = 0.016934
+2026-12-04 20:49:38,116 - lib.is_simulation - INFO - avg_repair_rate = 0.094413
+2026-12-04 20:49:52,521 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 29, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:50:01,427 - lib.is_simulation - INFO - avg_failure_rate = 0.016224
+2026-12-04 20:50:01,427 - lib.is_simulation - INFO - avg_repair_rate = 0.095057
+2026-12-04 20:50:07,355 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 31, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:50:24,131 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 30, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:50:46,830 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 28, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:50:58,256 - lib.is_simulation - INFO - avg_failure_rate = 0.016621
+2026-12-04 20:50:58,256 - lib.is_simulation - INFO - avg_repair_rate = 0.095911
+2026-12-04 20:51:28,965 - lib.is_simulation - INFO - avg_failure_rate = 0.017511
+2026-12-04 20:51:28,965 - lib.is_simulation - INFO - avg_repair_rate = 0.095688
+2026-12-04 20:51:30,053 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 32, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:51:32,266 - lib.is_simulation - INFO - avg_failure_rate = 0.016533
+2026-12-04 20:51:32,271 - lib.is_simulation - INFO - avg_repair_rate = 0.095115
+2026-12-04 20:52:05,201 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 31, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:52:08,850 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 30, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:52:44,686 - lib.is_simulation - INFO - avg_failure_rate = 0.017315
+2026-12-04 20:52:44,758 - lib.is_simulation - INFO - avg_repair_rate = 0.095644
+2026-12-04 20:52:46,287 - lib.is_simulation - INFO - avg_failure_rate = 0.017059
+2026-12-04 20:52:46,287 - lib.is_simulation - INFO - avg_repair_rate = 0.095649
+2026-12-04 20:52:51,729 - lib.is_simulation - INFO - avg_failure_rate = 0.015526
+2026-12-04 20:52:51,729 - lib.is_simulation - INFO - avg_repair_rate = 0.094885
+2026-12-04 20:52:58,478 - lib.is_simulation - INFO - avg_failure_rate = 0.015643
+2026-12-04 20:52:58,478 - lib.is_simulation - INFO - avg_repair_rate = 0.094570
+2026-12-04 20:53:12,157 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 33, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:53:25,525 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 29, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:53:26,689 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 31, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:53:31,763 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 32, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:54:15,930 - lib.is_simulation - INFO - avg_failure_rate = 0.016136
+2026-12-04 20:54:15,930 - lib.is_simulation - INFO - avg_repair_rate = 0.095167
+2026-12-04 20:54:48,879 - lib.is_simulation - INFO - avg_failure_rate = 0.016078
+2026-12-04 20:54:48,879 - lib.is_simulation - INFO - avg_repair_rate = 0.094918
+2026-12-04 20:54:48,981 - lib.is_simulation - INFO - avg_failure_rate = 0.015848
+2026-12-04 20:54:48,981 - lib.is_simulation - INFO - avg_repair_rate = 0.095207
+2026-12-04 20:54:52,997 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 30, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:55:02,410 - lib.is_simulation - INFO - avg_failure_rate = 0.018109
+2026-12-04 20:55:02,411 - lib.is_simulation - INFO - avg_repair_rate = 0.094796
+2026-12-04 20:55:23,640 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 32, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:55:30,238 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 33, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:55:55,133 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 34, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:57:07,297 - lib.is_simulation - INFO - avg_failure_rate = 0.015869
+2026-12-04 20:57:07,298 - lib.is_simulation - INFO - avg_repair_rate = 0.094932
+2026-12-04 20:57:11,016 - lib.is_simulation - INFO - avg_failure_rate = 0.016910
+2026-12-04 20:57:11,016 - lib.is_simulation - INFO - avg_repair_rate = 0.095465
+2026-12-04 20:57:13,402 - lib.is_simulation - INFO - avg_failure_rate = 0.016776
+2026-12-04 20:57:13,900 - lib.is_simulation - INFO - avg_repair_rate = 0.095396
+2026-12-04 20:57:18,360 - lib.is_simulation - INFO - avg_failure_rate = 0.016716
+2026-12-04 20:57:18,360 - lib.is_simulation - INFO - avg_repair_rate = 0.095800
+2026-12-04 20:57:40,599 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 35, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:57:45,383 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 34, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:57:52,049 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 33, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:57:55,681 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 31, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:58:17,236 - lib.is_simulation - INFO - avg_failure_rate = 0.016707
+2026-12-04 20:58:17,236 - lib.is_simulation - INFO - avg_repair_rate = 0.096918
+2026-12-04 20:58:48,801 - lib.is_simulation - INFO - avg_failure_rate = 0.016846
+2026-12-04 20:58:48,801 - lib.is_simulation - INFO - avg_repair_rate = 0.095262
+2026-12-04 20:58:50,979 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 34, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:58:56,909 - lib.is_simulation - INFO - avg_failure_rate = 0.017342
+2026-12-04 20:58:56,909 - lib.is_simulation - INFO - avg_repair_rate = 0.095251
+2026-12-04 20:59:19,483 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 35, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 20:59:33,259 - lib.is_simulation - INFO - avg_failure_rate = 0.017205
+2026-12-04 20:59:33,259 - lib.is_simulation - INFO - avg_repair_rate = 0.095789
+2026-12-04 20:59:38,490 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 36, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:00:08,576 - lib.is_simulation - INFO - avg_failure_rate = 0.016676
+2026-12-04 21:00:08,576 - lib.is_simulation - INFO - avg_repair_rate = 0.095907
+2026-12-04 21:00:30,811 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 32, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:00:36,895 - lib.is_simulation - INFO - avg_failure_rate = 0.017152
+2026-12-04 21:00:36,898 - lib.is_simulation - INFO - avg_repair_rate = 0.096227
+2026-12-04 21:01:09,041 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 35, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:01:40,684 - lib.is_simulation - INFO - avg_failure_rate = 0.017046
+2026-12-04 21:01:40,684 - lib.is_simulation - INFO - avg_repair_rate = 0.095031
+2026-12-04 21:01:59,375 - lib.is_simulation - INFO - avg_failure_rate = 0.016817
+2026-12-04 21:01:59,417 - lib.is_simulation - INFO - avg_repair_rate = 0.094809
+2026-12-04 21:02:38,956 - lib.is_simulation - INFO - avg_failure_rate = 0.016646
+2026-12-04 21:02:38,965 - lib.is_simulation - INFO - avg_repair_rate = 0.095256
+2026-12-04 21:02:47,782 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 33, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:02:48,943 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 36, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:03:11,886 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 37, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:03:45,449 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 36, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:03:48,189 - lib.is_simulation - INFO - avg_failure_rate = 0.016252
+2026-12-04 21:03:48,189 - lib.is_simulation - INFO - avg_repair_rate = 0.096201
+2026-12-04 21:03:51,434 - lib.is_simulation - INFO - avg_failure_rate = 0.017404
+2026-12-04 21:03:51,434 - lib.is_simulation - INFO - avg_repair_rate = 0.094089
+2026-12-04 21:04:11,959 - lib.is_simulation - INFO - avg_failure_rate = 0.016708
+2026-12-04 21:04:11,959 - lib.is_simulation - INFO - avg_repair_rate = 0.095074
+2026-12-04 21:04:12,556 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 38, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:04:17,550 - lib.is_simulation - INFO - avg_failure_rate = 0.016205
+2026-12-04 21:04:17,550 - lib.is_simulation - INFO - avg_repair_rate = 0.095179
+2026-12-04 21:04:21,547 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 37, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:04:46,143 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 37, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:04:47,292 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 34, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:05:32,415 - lib.is_simulation - INFO - avg_failure_rate = 0.017368
+2026-12-04 21:05:32,415 - lib.is_simulation - INFO - avg_repair_rate = 0.095540
+2026-12-04 21:05:43,600 - lib.is_simulation - INFO - avg_failure_rate = 0.015478
+2026-12-04 21:05:43,600 - lib.is_simulation - INFO - avg_repair_rate = 0.095094
+2026-12-04 21:05:54,089 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 39, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:06:05,766 - lib.is_simulation - INFO - avg_failure_rate = 0.016982
+2026-12-04 21:06:05,766 - lib.is_simulation - INFO - avg_repair_rate = 0.095355
+2026-12-04 21:06:09,314 - lib.is_simulation - INFO - avg_failure_rate = 0.015527
+2026-12-04 21:06:09,396 - lib.is_simulation - INFO - avg_repair_rate = 0.095191
+2026-12-04 21:06:16,964 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 38, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:06:39,050 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 38, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:06:54,386 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 35, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:07:11,847 - lib.is_simulation - INFO - avg_failure_rate = 0.016019
+2026-12-04 21:07:11,847 - lib.is_simulation - INFO - avg_repair_rate = 0.095265
+2026-12-04 21:07:51,295 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 40, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:08:08,831 - lib.is_simulation - INFO - avg_failure_rate = 0.015850
+2026-12-04 21:08:08,832 - lib.is_simulation - INFO - avg_repair_rate = 0.094011
+2026-12-04 21:08:17,068 - lib.is_simulation - INFO - avg_failure_rate = 0.016875
+2026-12-04 21:08:17,068 - lib.is_simulation - INFO - avg_repair_rate = 0.095296
+2026-12-04 21:08:27,927 - lib.is_simulation - INFO - avg_failure_rate = 0.016384
+2026-12-04 21:08:27,934 - lib.is_simulation - INFO - avg_repair_rate = 0.095382
+2026-12-04 21:08:38,048 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 36, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:08:44,369 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 39, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:08:59,336 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 39, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:09:36,010 - lib.is_simulation - INFO - avg_failure_rate = 0.015973
+2026-12-04 21:09:36,010 - lib.is_simulation - INFO - avg_repair_rate = 0.094329
+2026-12-04 21:09:57,523 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 41, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:10:05,073 - lib.is_simulation - INFO - avg_failure_rate = 0.016479
+2026-12-04 21:10:05,073 - lib.is_simulation - INFO - avg_repair_rate = 0.095080
+2026-12-04 21:10:05,383 - lib.is_simulation - INFO - avg_failure_rate = 0.016948
+2026-12-04 21:10:05,383 - lib.is_simulation - INFO - avg_repair_rate = 0.094865
+2026-12-04 21:10:37,279 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 37, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:10:40,741 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 40, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:10:58,422 - lib.is_simulation - INFO - avg_failure_rate = 0.016126
+2026-12-04 21:10:58,422 - lib.is_simulation - INFO - avg_repair_rate = 0.095689
+2026-12-04 21:11:15,560 - lib.is_simulation - INFO - avg_failure_rate = 0.015238
+2026-12-04 21:11:15,560 - lib.is_simulation - INFO - avg_repair_rate = 0.094296
+2026-12-04 21:11:19,596 - lib.is_simulation - INFO - avg_failure_rate = 0.015024
+2026-12-04 21:11:19,596 - lib.is_simulation - INFO - avg_repair_rate = 0.095570
+2026-12-04 21:11:30,499 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 40, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:11:44,602 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 42, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:11:47,766 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 38, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:12:14,514 - lib.is_simulation - INFO - avg_failure_rate = 0.016110
+2026-12-04 21:12:14,515 - lib.is_simulation - INFO - avg_repair_rate = 0.094447
+2026-12-04 21:12:22,405 - lib.is_simulation - INFO - avg_failure_rate = 0.016188
+2026-12-04 21:12:22,405 - lib.is_simulation - INFO - avg_repair_rate = 0.094884
+2026-12-04 21:12:47,840 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 41, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:12:49,758 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 41, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:12:50,524 - lib.is_simulation - INFO - avg_failure_rate = 0.015059
+2026-12-04 21:12:50,525 - lib.is_simulation - INFO - avg_repair_rate = 0.095127
+2026-12-04 21:13:04,043 - lib.is_simulation - INFO - avg_failure_rate = 0.016969
+2026-12-04 21:13:04,043 - lib.is_simulation - INFO - avg_repair_rate = 0.094958
+2026-12-04 21:13:23,713 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 39, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:13:26,506 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 43, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:13:31,842 - lib.is_simulation - INFO - avg_failure_rate = 0.016168
+2026-12-04 21:13:31,843 - lib.is_simulation - INFO - avg_repair_rate = 0.095604
+2026-12-04 21:14:01,371 - lib.is_simulation - INFO - avg_failure_rate = 0.016049
+2026-12-04 21:14:01,371 - lib.is_simulation - INFO - avg_repair_rate = 0.095517
+2026-12-04 21:14:10,449 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 42, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:14:21,360 - lib.is_simulation - INFO - avg_failure_rate = 0.016541
+2026-12-04 21:14:21,360 - lib.is_simulation - INFO - avg_repair_rate = 0.094884
+2026-12-04 21:14:31,269 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 40, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:14:45,933 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 42, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:14:47,625 - lib.is_simulation - INFO - avg_failure_rate = 0.016008
+2026-12-04 21:14:47,626 - lib.is_simulation - INFO - avg_repair_rate = 0.095143
+2026-12-04 21:15:13,934 - lib.is_simulation - INFO - avg_failure_rate = 0.016501
+2026-12-04 21:15:13,935 - lib.is_simulation - INFO - avg_repair_rate = 0.096148
+2026-12-04 21:15:14,873 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 44, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:15:29,737 - lib.is_simulation - INFO - avg_failure_rate = 0.016041
+2026-12-04 21:15:30,334 - lib.is_simulation - INFO - avg_repair_rate = 0.095224
+2026-12-04 21:15:48,839 - lib.is_simulation - INFO - avg_failure_rate = 0.017085
+2026-12-04 21:15:48,839 - lib.is_simulation - INFO - avg_repair_rate = 0.094830
+2026-12-04 21:15:51,652 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 41, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:16:04,641 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 43, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:16:33,423 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 43, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:16:36,065 - lib.is_simulation - INFO - avg_failure_rate = 0.016119
+2026-12-04 21:16:36,065 - lib.is_simulation - INFO - avg_repair_rate = 0.095305
+2026-12-04 21:17:15,465 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 45, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:17:17,205 - lib.is_simulation - INFO - avg_failure_rate = 0.016391
+2026-12-04 21:17:17,205 - lib.is_simulation - INFO - avg_repair_rate = 0.095133
+2026-12-04 21:17:33,692 - lib.is_simulation - INFO - avg_failure_rate = 0.016171
+2026-12-04 21:17:35,255 - lib.is_simulation - INFO - avg_repair_rate = 0.095067
+2026-12-04 21:18:01,150 - lib.is_simulation - INFO - avg_failure_rate = 0.016281
+2026-12-04 21:18:01,433 - lib.is_simulation - INFO - avg_repair_rate = 0.095150
+2026-12-04 21:18:02,387 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 42, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:18:07,739 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 44, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:18:39,339 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 46, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:18:49,113 - lib.is_simulation - INFO - avg_failure_rate = 0.016100
+2026-12-04 21:18:49,118 - lib.is_simulation - INFO - avg_repair_rate = 0.095271
+2026-12-04 21:19:02,694 - lib.is_simulation - INFO - avg_failure_rate = 0.016685
+2026-12-04 21:19:02,695 - lib.is_simulation - INFO - avg_repair_rate = 0.095038
+2026-12-04 21:19:28,986 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 44, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:19:38,426 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 45, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:19:46,077 - lib.is_simulation - INFO - avg_failure_rate = 0.015936
+2026-12-04 21:19:46,077 - lib.is_simulation - INFO - avg_repair_rate = 0.095941
+2026-12-04 21:19:52,072 - lib.is_simulation - INFO - avg_failure_rate = 0.017195
+2026-12-04 21:19:52,072 - lib.is_simulation - INFO - avg_repair_rate = 0.095503
+2026-12-04 21:20:19,532 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 43, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:20:33,593 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 47, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:20:37,636 - lib.is_simulation - INFO - avg_failure_rate = 0.017244
+2026-12-04 21:20:37,637 - lib.is_simulation - INFO - avg_repair_rate = 0.095395
+2026-12-04 21:20:46,427 - lib.is_simulation - INFO - avg_failure_rate = 0.017734
+2026-12-04 21:20:46,427 - lib.is_simulation - INFO - avg_repair_rate = 0.095521
+2026-12-04 21:21:13,647 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 45, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:21:23,962 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 46, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:21:39,024 - lib.is_simulation - INFO - avg_failure_rate = 0.015594
+2026-12-04 21:21:39,024 - lib.is_simulation - INFO - avg_repair_rate = 0.095550
+2026-12-04 21:21:47,862 - lib.is_simulation - INFO - avg_failure_rate = 0.016457
+2026-12-04 21:21:47,862 - lib.is_simulation - INFO - avg_repair_rate = 0.095530
+2026-12-04 21:22:06,809 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 48, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:22:22,050 - lib.is_simulation - INFO - avg_failure_rate = 0.016149
+2026-12-04 21:22:22,051 - lib.is_simulation - INFO - avg_repair_rate = 0.095693
+2026-12-04 21:22:26,329 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 44, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:22:36,473 - lib.is_simulation - INFO - avg_failure_rate = 0.015551
+2026-12-04 21:22:36,473 - lib.is_simulation - INFO - avg_repair_rate = 0.094796
+2026-12-04 21:22:57,536 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 46, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:23:05,895 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 47, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:23:23,239 - lib.is_simulation - INFO - avg_failure_rate = 0.016150
+2026-12-04 21:23:23,239 - lib.is_simulation - INFO - avg_repair_rate = 0.095585
+2026-12-04 21:23:47,394 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 49, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:23:49,266 - lib.is_simulation - INFO - avg_failure_rate = 0.015628
+2026-12-04 21:23:49,266 - lib.is_simulation - INFO - avg_repair_rate = 0.095076
+2026-12-04 21:23:51,811 - lib.is_simulation - INFO - avg_failure_rate = 0.017296
+2026-12-04 21:23:51,811 - lib.is_simulation - INFO - avg_repair_rate = 0.095540
+2026-12-04 21:24:20,770 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 48, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:24:22,468 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 45, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:24:22,637 - lib.is_simulation - INFO - avg_failure_rate = 0.015635
+2026-12-04 21:24:22,637 - lib.is_simulation - INFO - avg_repair_rate = 0.094656
+2026-12-04 21:24:55,364 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 47, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:25:15,124 - lib.is_simulation - INFO - avg_failure_rate = 0.017058
+2026-12-04 21:25:15,124 - lib.is_simulation - INFO - avg_repair_rate = 0.095463
+2026-12-04 21:25:37,433 - lib.is_simulation - INFO - avg_failure_rate = 0.016463
+2026-12-04 21:25:37,434 - lib.is_simulation - INFO - avg_repair_rate = 0.094638
+2026-12-04 21:25:53,062 - lib.is_simulation - INFO - avg_failure_rate = 0.015580
+2026-12-04 21:25:53,063 - lib.is_simulation - INFO - avg_repair_rate = 0.095781
+2026-12-04 21:26:11,867 - lib.is_simulation - INFO - avg_failure_rate = 0.016443
+2026-12-04 21:26:11,867 - lib.is_simulation - INFO - avg_repair_rate = 0.094274
+2026-12-04 21:26:20,525 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 50, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:26:23,496 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 49, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:26:48,803 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 46, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:26:59,631 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 48, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:27:38,616 - lib.is_simulation - INFO - avg_failure_rate = 0.017040
+2026-12-04 21:27:38,616 - lib.is_simulation - INFO - avg_repair_rate = 0.095301
+2026-12-04 21:27:49,913 - lib.is_simulation - INFO - avg_failure_rate = 0.016966
+2026-12-04 21:27:49,913 - lib.is_simulation - INFO - avg_repair_rate = 0.095294
+2026-12-04 21:28:24,613 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 47, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:28:32,363 - lib.is_simulation - INFO - avg_failure_rate = 0.017156
+2026-12-04 21:28:32,363 - lib.is_simulation - INFO - avg_repair_rate = 0.094892
+2026-12-04 21:28:50,565 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 50, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:28:58,030 - lib.is_simulation - INFO - avg_failure_rate = 0.016114
+2026-12-04 21:28:58,030 - lib.is_simulation - INFO - avg_repair_rate = 0.096303
+2026-12-04 21:29:22,441 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 51, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:29:49,950 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 49, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:30:06,038 - lib.is_simulation - INFO - avg_failure_rate = 0.015758
+2026-12-04 21:30:06,038 - lib.is_simulation - INFO - avg_repair_rate = 0.096020
+2026-12-04 21:30:19,868 - lib.is_simulation - INFO - avg_failure_rate = 0.016079
+2026-12-04 21:30:19,868 - lib.is_simulation - INFO - avg_repair_rate = 0.094869
+2026-12-04 21:30:46,530 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 48, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:31:02,578 - lib.is_simulation - INFO - avg_failure_rate = 0.017249
+2026-12-04 21:31:02,578 - lib.is_simulation - INFO - avg_repair_rate = 0.096936
+2026-12-04 21:31:05,486 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 52, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:31:13,397 - lib.is_simulation - INFO - avg_failure_rate = 0.016413
+2026-12-04 21:31:13,397 - lib.is_simulation - INFO - avg_repair_rate = 0.094383
+2026-12-04 21:31:35,500 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 51, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:32:01,748 - lib.is_simulation - INFO - avg_failure_rate = 0.016525
+2026-12-04 21:32:01,748 - lib.is_simulation - INFO - avg_repair_rate = 0.095486
+2026-12-04 21:32:04,340 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 50, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:32:10,184 - lib.is_simulation - INFO - avg_failure_rate = 0.017312
+2026-12-04 21:32:10,185 - lib.is_simulation - INFO - avg_repair_rate = 0.095596
+2026-12-04 21:32:37,476 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 53, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:32:55,522 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 49, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:33:22,505 - lib.is_simulation - INFO - avg_failure_rate = 0.016233
+2026-12-04 21:33:22,505 - lib.is_simulation - INFO - avg_repair_rate = 0.095536
+2026-12-04 21:33:40,638 - lib.is_simulation - INFO - avg_failure_rate = 0.016642
+2026-12-04 21:33:40,638 - lib.is_simulation - INFO - avg_repair_rate = 0.095308
+2026-12-04 21:33:52,120 - lib.is_simulation - INFO - avg_failure_rate = 0.016822
+2026-12-04 21:33:52,120 - lib.is_simulation - INFO - avg_repair_rate = 0.094868
+2026-12-04 21:34:05,313 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 52, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:34:11,418 - lib.is_simulation - INFO - avg_failure_rate = 0.017187
+2026-12-04 21:34:11,418 - lib.is_simulation - INFO - avg_repair_rate = 0.095003
+2026-12-04 21:34:24,515 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 51, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:34:33,797 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 50, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:34:50,872 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 54, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:35:09,122 - lib.is_simulation - INFO - avg_failure_rate = 0.016923
+2026-12-04 21:35:09,122 - lib.is_simulation - INFO - avg_repair_rate = 0.095756
+2026-12-04 21:35:37,009 - lib.is_simulation - INFO - avg_failure_rate = 0.014700
+2026-12-04 21:35:37,009 - lib.is_simulation - INFO - avg_repair_rate = 0.095964
+2026-12-04 21:35:47,066 - lib.is_simulation - INFO - avg_failure_rate = 0.016185
+2026-12-04 21:35:47,067 - lib.is_simulation - INFO - avg_repair_rate = 0.095690
+2026-12-04 21:35:52,067 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 51, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:36:04,721 - lib.is_simulation - INFO - avg_failure_rate = 0.016747
+2026-12-04 21:36:04,722 - lib.is_simulation - INFO - avg_repair_rate = 0.095935
+2026-12-04 21:36:19,271 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 52, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:36:21,523 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 55, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:36:35,715 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 53, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:37:13,884 - lib.is_simulation - INFO - avg_failure_rate = 0.016291
+2026-12-04 21:37:13,884 - lib.is_simulation - INFO - avg_repair_rate = 0.094794
+2026-12-04 21:37:29,258 - lib.is_simulation - INFO - avg_failure_rate = 0.017124
+2026-12-04 21:37:29,258 - lib.is_simulation - INFO - avg_repair_rate = 0.095179
+2026-12-04 21:37:53,632 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 52, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:38:04,101 - lib.is_simulation - INFO - avg_failure_rate = 0.015047
+2026-12-04 21:38:04,101 - lib.is_simulation - INFO - avg_repair_rate = 0.095221
+2026-12-04 21:38:10,283 - lib.is_simulation - INFO - avg_failure_rate = 0.016833
+2026-12-04 21:38:10,283 - lib.is_simulation - INFO - avg_repair_rate = 0.095105
+2026-12-04 21:38:16,472 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 56, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:38:40,550 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 53, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:39:08,168 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 54, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:39:42,007 - lib.is_simulation - INFO - avg_failure_rate = 0.017079
+2026-12-04 21:39:42,007 - lib.is_simulation - INFO - avg_repair_rate = 0.095487
+2026-12-04 21:39:43,859 - lib.is_simulation - INFO - avg_failure_rate = 0.014683
+2026-12-04 21:39:43,859 - lib.is_simulation - INFO - avg_repair_rate = 0.095583
+2026-12-04 21:40:37,344 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 53, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:40:40,052 - lib.is_simulation - INFO - avg_failure_rate = 0.017446
+2026-12-04 21:40:40,062 - lib.is_simulation - INFO - avg_repair_rate = 0.095873
+2026-12-04 21:41:14,460 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 54, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:42:13,787 - lib.is_simulation - INFO - avg_failure_rate = 0.017412
+2026-12-04 21:42:13,914 - lib.is_simulation - INFO - avg_repair_rate = 0.095799
+2026-12-04 21:42:20,979 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 57, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:42:21,323 - lib.is_simulation - INFO - avg_failure_rate = 0.015245
+2026-12-04 21:42:21,323 - lib.is_simulation - INFO - avg_repair_rate = 0.094797
+2026-12-04 21:43:11,765 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 54, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:43:20,126 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 55, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:43:25,443 - lib.is_simulation - INFO - avg_failure_rate = 0.016512
+2026-12-04 21:43:25,491 - lib.is_simulation - INFO - avg_repair_rate = 0.095044
+2026-12-04 21:44:19,504 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 55, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:44:23,759 - lib.is_simulation - INFO - avg_failure_rate = 0.015137
+2026-12-04 21:44:23,807 - lib.is_simulation - INFO - avg_repair_rate = 0.095071
+2026-12-04 21:44:26,231 - lib.is_simulation - INFO - avg_failure_rate = 0.016898
+2026-12-04 21:44:26,231 - lib.is_simulation - INFO - avg_repair_rate = 0.096088
+2026-12-04 21:44:54,538 - lib.is_simulation - INFO - avg_failure_rate = 0.016887
+2026-12-04 21:44:54,539 - lib.is_simulation - INFO - avg_repair_rate = 0.095546
+2026-12-04 21:45:12,292 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 56, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:45:25,880 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 55, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:45:54,573 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 58, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:47:29,122 - lib.is_simulation - INFO - avg_failure_rate = 0.016512
+2026-12-04 21:47:29,127 - lib.is_simulation - INFO - avg_repair_rate = 0.095508
+2026-12-04 21:47:31,921 - lib.is_simulation - INFO - avg_failure_rate = 0.016052
+2026-12-04 21:47:31,921 - lib.is_simulation - INFO - avg_repair_rate = 0.095309
+2026-12-04 21:47:51,516 - lib.is_simulation - INFO - avg_failure_rate = 0.017181
+2026-12-04 21:47:51,516 - lib.is_simulation - INFO - avg_repair_rate = 0.095365
+2026-12-04 21:48:33,527 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 59, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:48:41,126 - lib.is_simulation - INFO - avg_failure_rate = 0.017133
+2026-12-04 21:48:41,127 - lib.is_simulation - INFO - avg_repair_rate = 0.095639
+2026-12-04 21:48:50,014 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 56, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:49:06,658 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 56, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:49:19,884 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 57, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:49:43,001 - lib.is_simulation - INFO - avg_failure_rate = 0.016071
+2026-12-04 21:49:43,001 - lib.is_simulation - INFO - avg_repair_rate = 0.095748
+2026-12-04 21:50:08,908 - lib.is_simulation - INFO - avg_failure_rate = 0.016537
+2026-12-04 21:50:08,908 - lib.is_simulation - INFO - avg_repair_rate = 0.095095
+2026-12-04 21:50:33,883 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 60, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:50:40,634 - lib.is_simulation - INFO - avg_failure_rate = 0.016122
+2026-12-04 21:50:40,635 - lib.is_simulation - INFO - avg_repair_rate = 0.096210
+2026-12-04 21:50:43,248 - lib.is_simulation - INFO - avg_failure_rate = 0.015646
+2026-12-04 21:50:45,375 - lib.is_simulation - INFO - avg_repair_rate = 0.094610
+2026-12-04 21:51:06,616 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 57, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:51:35,758 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 57, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:51:43,537 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 58, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:52:25,224 - lib.is_simulation - INFO - avg_failure_rate = 0.015867
+2026-12-04 21:52:25,224 - lib.is_simulation - INFO - avg_repair_rate = 0.096333
+2026-12-04 21:52:47,119 - lib.is_simulation - INFO - avg_failure_rate = 0.015425
+2026-12-04 21:52:47,198 - lib.is_simulation - INFO - avg_repair_rate = 0.094808
+2026-12-04 21:52:52,548 - lib.is_simulation - INFO - avg_failure_rate = 0.016804
+2026-12-04 21:52:52,550 - lib.is_simulation - INFO - avg_repair_rate = 0.095780
+2026-12-04 21:53:01,798 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 61, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:53:13,039 - lib.is_simulation - INFO - avg_failure_rate = 0.016229
+2026-12-04 21:53:13,053 - lib.is_simulation - INFO - avg_repair_rate = 0.095121
+2026-12-04 21:53:21,602 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 58, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:53:24,865 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 58, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:54:01,677 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 59, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:54:16,197 - lib.is_simulation - INFO - avg_failure_rate = 0.017341
+2026-12-04 21:54:16,198 - lib.is_simulation - INFO - avg_repair_rate = 0.095083
+2026-12-04 21:54:35,075 - lib.is_simulation - INFO - avg_failure_rate = 0.015628
+2026-12-04 21:54:35,076 - lib.is_simulation - INFO - avg_repair_rate = 0.095661
+2026-12-04 21:54:38,117 - lib.is_simulation - INFO - avg_failure_rate = 0.017391
+2026-12-04 21:54:38,117 - lib.is_simulation - INFO - avg_repair_rate = 0.095149
+2026-12-04 21:54:41,222 - lib.is_simulation - INFO - avg_failure_rate = 0.015626
+2026-12-04 21:54:41,223 - lib.is_simulation - INFO - avg_repair_rate = 0.095797
+2026-12-04 21:54:47,892 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 59, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:54:56,972 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 60, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:55:06,199 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 59, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:55:10,420 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 62, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:55:48,682 - lib.is_simulation - INFO - avg_failure_rate = 0.016647
+2026-12-04 21:55:48,682 - lib.is_simulation - INFO - avg_repair_rate = 0.095462
+2026-12-04 21:56:08,456 - lib.is_simulation - INFO - avg_failure_rate = 0.016711
+2026-12-04 21:56:08,456 - lib.is_simulation - INFO - avg_repair_rate = 0.095647
+2026-12-04 21:56:17,382 - lib.is_simulation - INFO - avg_failure_rate = 0.016745
+2026-12-04 21:56:18,229 - lib.is_simulation - INFO - avg_failure_rate = 0.014927
+2026-12-04 21:56:18,229 - lib.is_simulation - INFO - avg_repair_rate = 0.094736
+2026-12-04 21:56:19,506 - lib.is_simulation - INFO - avg_repair_rate = 0.095925
+2026-12-04 21:56:23,842 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 60, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:56:41,822 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 61, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:56:47,900 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 63, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:56:51,563 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 60, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:57:25,735 - lib.is_simulation - INFO - avg_failure_rate = 0.016731
+2026-12-04 21:57:25,735 - lib.is_simulation - INFO - avg_repair_rate = 0.095274
+2026-12-04 21:57:36,722 - lib.is_simulation - INFO - avg_failure_rate = 0.015279
+2026-12-04 21:57:36,722 - lib.is_simulation - INFO - avg_repair_rate = 0.094828
+2026-12-04 21:57:51,468 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 61, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:57:54,480 - lib.is_simulation - INFO - avg_failure_rate = 0.015697
+2026-12-04 21:57:54,839 - lib.is_simulation - INFO - avg_repair_rate = 0.095124
+2026-12-04 21:58:05,566 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 61, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:58:09,710 - lib.is_simulation - INFO - avg_failure_rate = 0.016424
+2026-12-04 21:58:09,710 - lib.is_simulation - INFO - avg_repair_rate = 0.095565
+2026-12-04 21:58:24,481 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 64, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:58:38,825 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 62, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:58:57,679 - lib.is_simulation - INFO - avg_failure_rate = 0.016961
+2026-12-04 21:58:57,680 - lib.is_simulation - INFO - avg_repair_rate = 0.095362
+2026-12-04 21:58:59,177 - lib.is_simulation - INFO - avg_failure_rate = 0.017647
+2026-12-04 21:58:59,177 - lib.is_simulation - INFO - avg_repair_rate = 0.095499
+2026-12-04 21:59:22,460 - lib.is_simulation - INFO - avg_failure_rate = 0.016619
+2026-12-04 21:59:22,460 - lib.is_simulation - INFO - avg_repair_rate = 0.095572
+2026-12-04 21:59:32,965 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 62, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 21:59:34,479 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 62, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:00:13,617 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 63, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:00:32,308 - lib.is_simulation - INFO - avg_failure_rate = 0.015167
+2026-12-04 22:00:32,309 - lib.is_simulation - INFO - avg_repair_rate = 0.095485
+2026-12-04 22:01:07,848 - lib.is_simulation - INFO - avg_failure_rate = 0.016507
+2026-12-04 22:01:07,849 - lib.is_simulation - INFO - avg_repair_rate = 0.096276
+2026-12-04 22:01:38,407 - lib.is_simulation - INFO - avg_failure_rate = 0.015232
+2026-12-04 22:01:38,407 - lib.is_simulation - INFO - avg_repair_rate = 0.095131
+2026-12-04 22:01:45,779 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 65, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:01:52,575 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 63, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:01:59,206 - lib.is_simulation - INFO - avg_failure_rate = 0.016572
+2026-12-04 22:01:59,206 - lib.is_simulation - INFO - avg_repair_rate = 0.094741
+2026-12-04 22:02:22,723 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 64, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:02:37,838 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 63, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:03:20,521 - lib.is_simulation - INFO - avg_failure_rate = 0.015444
+2026-12-04 22:03:20,521 - lib.is_simulation - INFO - avg_repair_rate = 0.095233
+2026-12-04 22:03:48,225 - lib.is_simulation - INFO - avg_failure_rate = 0.016684
+2026-12-04 22:03:48,327 - lib.is_simulation - INFO - avg_repair_rate = 0.094129
+2026-12-04 22:03:55,782 - lib.is_simulation - INFO - avg_failure_rate = 0.016672
+2026-12-04 22:03:55,800 - lib.is_simulation - INFO - avg_repair_rate = 0.095443
+2026-12-04 22:04:00,391 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 65, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:04:34,653 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 64, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:04:37,002 - lib.is_simulation - INFO - avg_failure_rate = 0.016320
+2026-12-04 22:04:37,168 - lib.is_simulation - INFO - avg_repair_rate = 0.094941
+2026-12-04 22:04:57,411 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 66, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:05:18,337 - lib.is_simulation - INFO - avg_failure_rate = 0.017178
+2026-12-04 22:05:18,337 - lib.is_simulation - INFO - avg_repair_rate = 0.095218
+2026-12-04 22:05:59,785 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 64, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:06:18,909 - lib.is_simulation - INFO - avg_failure_rate = 0.017417
+2026-12-04 22:06:18,910 - lib.is_simulation - INFO - avg_repair_rate = 0.095215
+2026-12-04 22:06:24,142 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 66, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:07:38,385 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 65, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:08:01,136 - lib.is_simulation - INFO - avg_failure_rate = 0.016635
+2026-12-04 22:08:01,136 - lib.is_simulation - INFO - avg_repair_rate = 0.095819
+2026-12-04 22:08:04,752 - lib.is_simulation - INFO - avg_failure_rate = 0.016983
+2026-12-04 22:08:04,842 - lib.is_simulation - INFO - avg_repair_rate = 0.095563
+2026-12-04 22:08:42,632 - lib.is_simulation - INFO - avg_failure_rate = 0.015758
+2026-12-04 22:08:42,634 - lib.is_simulation - INFO - avg_repair_rate = 0.094939
+2026-12-04 22:09:16,156 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 65, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:09:40,199 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 67, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:09:43,629 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 67, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:10:19,760 - lib.is_simulation - INFO - avg_failure_rate = 0.016709
+2026-12-04 22:10:19,760 - lib.is_simulation - INFO - avg_repair_rate = 0.095318
+2026-12-04 22:10:28,131 - lib.is_simulation - INFO - avg_failure_rate = 0.016978
+2026-12-04 22:10:28,131 - lib.is_simulation - INFO - avg_repair_rate = 0.095951
+2026-12-04 22:11:21,809 - lib.is_simulation - INFO - avg_failure_rate = 0.015534
+2026-12-04 22:11:21,809 - lib.is_simulation - INFO - avg_repair_rate = 0.095284
+2026-12-04 22:11:34,633 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 66, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:11:35,650 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 66, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:12:04,118 - lib.is_simulation - INFO - avg_failure_rate = 0.015900
+2026-12-04 22:12:04,119 - lib.is_simulation - INFO - avg_repair_rate = 0.095549
+2026-12-04 22:12:45,828 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 68, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:13:21,402 - lib.is_simulation - INFO - avg_failure_rate = 0.016290
+2026-12-04 22:13:21,408 - lib.is_simulation - INFO - avg_repair_rate = 0.095019
+2026-12-04 22:13:29,873 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 68, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:14:09,352 - lib.is_simulation - INFO - avg_failure_rate = 0.015899
+2026-12-04 22:14:09,352 - lib.is_simulation - INFO - avg_repair_rate = 0.095911
+2026-12-04 22:14:19,870 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 67, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:14:32,803 - lib.is_simulation - INFO - avg_failure_rate = 0.015326
+2026-12-04 22:14:32,806 - lib.is_simulation - INFO - avg_repair_rate = 0.095480
+2026-12-04 22:15:05,595 - lib.is_simulation - INFO - avg_failure_rate = 0.016689
+2026-12-04 22:15:06,811 - lib.is_simulation - INFO - avg_repair_rate = 0.095608
+2026-12-04 22:15:13,470 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 67, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:15:18,079 - lib.is_simulation - INFO - avg_failure_rate = 0.017465
+2026-12-04 22:15:18,080 - lib.is_simulation - INFO - avg_repair_rate = 0.096533
+2026-12-04 22:15:34,820 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 69, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:15:59,102 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 68, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:16:35,879 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 69, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:16:56,390 - lib.is_simulation - INFO - avg_failure_rate = 0.016794
+2026-12-04 22:16:56,390 - lib.is_simulation - INFO - avg_repair_rate = 0.095080
+2026-12-04 22:17:10,974 - lib.is_simulation - INFO - avg_failure_rate = 0.017132
+2026-12-04 22:17:10,975 - lib.is_simulation - INFO - avg_repair_rate = 0.095250
+2026-12-04 22:17:34,050 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 68, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:17:38,119 - lib.is_simulation - INFO - avg_failure_rate = 0.016778
+2026-12-04 22:17:38,119 - lib.is_simulation - INFO - avg_repair_rate = 0.095337
+2026-12-04 22:17:39,311 - lib.is_simulation - INFO - avg_failure_rate = 0.016336
+2026-12-04 22:17:39,311 - lib.is_simulation - INFO - avg_repair_rate = 0.095382
+2026-12-04 22:17:43,459 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 70, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:18:21,943 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 69, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:18:37,733 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 70, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:19:08,160 - lib.is_simulation - INFO - avg_failure_rate = 0.016153
+2026-12-04 22:19:08,160 - lib.is_simulation - INFO - avg_repair_rate = 0.094968
+2026-12-04 22:19:16,951 - lib.is_simulation - INFO - avg_failure_rate = 0.015815
+2026-12-04 22:19:16,952 - lib.is_simulation - INFO - avg_repair_rate = 0.095367
+2026-12-04 22:19:53,992 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 69, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:19:56,874 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 71, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:20:21,333 - lib.is_simulation - INFO - avg_failure_rate = 0.014695
+2026-12-04 22:20:21,333 - lib.is_simulation - INFO - avg_repair_rate = 0.095448
+2026-12-04 22:20:47,647 - lib.is_simulation - INFO - avg_failure_rate = 0.016607
+2026-12-04 22:20:48,592 - lib.is_simulation - INFO - avg_repair_rate = 0.095308
+2026-12-04 22:21:06,756 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 70, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:21:38,344 - lib.is_simulation - INFO - avg_failure_rate = 0.016668
+2026-12-04 22:21:38,344 - lib.is_simulation - INFO - avg_repair_rate = 0.096128
+2026-12-04 22:21:41,997 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 71, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:22:15,160 - lib.is_simulation - INFO - avg_failure_rate = 0.016653
+2026-12-04 22:22:15,160 - lib.is_simulation - INFO - avg_repair_rate = 0.094808
+2026-12-04 22:22:17,636 - lib.is_simulation - INFO - avg_failure_rate = 0.016155
+2026-12-04 22:22:17,636 - lib.is_simulation - INFO - avg_repair_rate = 0.094905
+2026-12-04 22:22:22,159 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 72, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:22:55,342 - lib.is_simulation - INFO - avg_failure_rate = 0.016713
+2026-12-04 22:22:55,343 - lib.is_simulation - INFO - avg_repair_rate = 0.094558
+2026-12-04 22:22:59,188 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 71, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:23:03,877 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 70, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:23:18,768 - lib.is_simulation - INFO - avg_failure_rate = 0.015509
+2026-12-04 22:23:18,768 - lib.is_simulation - INFO - avg_repair_rate = 0.094473
+2026-12-04 22:23:55,249 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 72, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:24:09,973 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 73, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:24:47,558 - lib.is_simulation - INFO - avg_failure_rate = 0.015887
+2026-12-04 22:24:49,792 - lib.is_simulation - INFO - avg_repair_rate = 0.095302
+2026-12-04 22:25:11,340 - lib.is_simulation - INFO - avg_failure_rate = 0.016281
+2026-12-04 22:25:11,340 - lib.is_simulation - INFO - avg_repair_rate = 0.095835
+2026-12-04 22:25:17,949 - lib.is_simulation - INFO - avg_failure_rate = 0.015537
+2026-12-04 22:25:17,950 - lib.is_simulation - INFO - avg_repair_rate = 0.095445
+2026-12-04 22:25:31,682 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 72, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:25:55,151 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 73, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:26:05,661 - lib.is_simulation - INFO - avg_failure_rate = 0.015799
+2026-12-04 22:26:06,632 - lib.is_simulation - INFO - avg_repair_rate = 0.095330
+2026-12-04 22:26:10,151 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 71, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:27:00,191 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 74, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:27:23,575 - lib.is_simulation - INFO - avg_failure_rate = 0.015471
+2026-12-04 22:27:23,575 - lib.is_simulation - INFO - avg_repair_rate = 0.095919
+2026-12-04 22:27:24,332 - lib.is_simulation - INFO - avg_failure_rate = 0.015522
+2026-12-04 22:27:24,332 - lib.is_simulation - INFO - avg_repair_rate = 0.096394
+2026-12-04 22:27:27,208 - lib.is_simulation - INFO - avg_failure_rate = 0.016897
+2026-12-04 22:27:27,208 - lib.is_simulation - INFO - avg_repair_rate = 0.095288
+2026-12-04 22:28:04,398 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 74, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:28:11,036 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 73, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:28:19,824 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 72, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:28:24,684 - lib.is_simulation - INFO - avg_failure_rate = 0.016627
+2026-12-04 22:28:24,684 - lib.is_simulation - INFO - avg_repair_rate = 0.095947
+2026-12-04 22:29:09,125 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 75, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:29:35,555 - lib.is_simulation - INFO - avg_failure_rate = 0.017020
+2026-12-04 22:29:35,556 - lib.is_simulation - INFO - avg_repair_rate = 0.095059
+2026-12-04 22:29:43,295 - lib.is_simulation - INFO - avg_failure_rate = 0.015470
+2026-12-04 22:29:43,295 - lib.is_simulation - INFO - avg_repair_rate = 0.095105
+2026-12-04 22:29:52,016 - lib.is_simulation - INFO - avg_failure_rate = 0.017912
+2026-12-04 22:29:52,017 - lib.is_simulation - INFO - avg_repair_rate = 0.095688
+2026-12-04 22:30:15,335 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 75, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:30:22,151 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 74, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:30:37,822 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 73, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:30:49,578 - lib.is_simulation - INFO - avg_failure_rate = 0.015854
+2026-12-04 22:30:49,578 - lib.is_simulation - INFO - avg_repair_rate = 0.095418
+2026-12-04 22:31:19,769 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 76, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:31:53,429 - lib.is_simulation - INFO - avg_failure_rate = 0.016829
+2026-12-04 22:31:53,430 - lib.is_simulation - INFO - avg_repair_rate = 0.095924
+2026-12-04 22:32:05,295 - lib.is_simulation - INFO - avg_failure_rate = 0.016000
+2026-12-04 22:32:05,295 - lib.is_simulation - INFO - avg_repair_rate = 0.095407
+2026-12-04 22:32:28,609 - lib.is_simulation - INFO - avg_failure_rate = 0.016235
+2026-12-04 22:32:28,609 - lib.is_simulation - INFO - avg_repair_rate = 0.096024
+2026-12-04 22:32:36,155 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 74, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:32:40,441 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 75, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:32:48,399 - lib.is_simulation - INFO - avg_failure_rate = 0.017382
+2026-12-04 22:32:48,890 - lib.is_simulation - INFO - avg_repair_rate = 0.095915
+2026-12-04 22:33:13,032 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 76, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:33:28,246 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 77, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:34:01,157 - lib.is_simulation - INFO - avg_failure_rate = 0.016353
+2026-12-04 22:34:01,157 - lib.is_simulation - INFO - avg_repair_rate = 0.095872
+2026-12-04 22:34:25,558 - lib.is_simulation - INFO - avg_failure_rate = 0.016634
+2026-12-04 22:34:25,558 - lib.is_simulation - INFO - avg_repair_rate = 0.095344
+2026-12-04 22:34:33,834 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 75, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:34:37,045 - lib.is_simulation - INFO - avg_failure_rate = 0.016595
+2026-12-04 22:34:37,051 - lib.is_simulation - INFO - avg_repair_rate = 0.095022
+2026-12-04 22:34:52,347 - lib.is_simulation - INFO - avg_failure_rate = 0.017833
+2026-12-04 22:34:52,347 - lib.is_simulation - INFO - avg_repair_rate = 0.095014
+2026-12-04 22:35:09,109 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 77, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:35:12,876 - lib.is_simulation - INFO - avg_failure_rate = 0.017202
+2026-12-04 22:35:12,877 - lib.is_simulation - INFO - avg_repair_rate = 0.096168
+2026-12-04 22:35:20,084 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 78, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:35:24,153 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 76, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:35:55,218 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 76, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:36:11,060 - lib.is_simulation - INFO - avg_failure_rate = 0.014892
+2026-12-04 22:36:11,066 - lib.is_simulation - INFO - avg_repair_rate = 0.095228
+2026-12-04 22:36:58,175 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 77, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:37:33,715 - lib.is_simulation - INFO - avg_failure_rate = 0.016491
+2026-12-04 22:37:33,718 - lib.is_simulation - INFO - avg_repair_rate = 0.095936
+2026-12-04 22:37:57,333 - lib.is_simulation - INFO - avg_failure_rate = 0.016076
+2026-12-04 22:37:57,389 - lib.is_simulation - INFO - avg_repair_rate = 0.095804
+2026-12-04 22:37:57,946 - lib.is_simulation - INFO - avg_failure_rate = 0.015863
+2026-12-04 22:37:57,975 - lib.is_simulation - INFO - avg_repair_rate = 0.096048
+2026-12-04 22:38:33,842 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 79, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:38:52,569 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 77, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:38:58,844 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 78, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:39:41,271 - lib.is_simulation - INFO - avg_failure_rate = 0.016808
+2026-12-04 22:39:41,272 - lib.is_simulation - INFO - avg_repair_rate = 0.095392
+2026-12-04 22:39:53,300 - lib.is_simulation - INFO - avg_failure_rate = 0.016490
+2026-12-04 22:39:53,378 - lib.is_simulation - INFO - avg_repair_rate = 0.094606
+2026-12-04 22:40:06,269 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 80, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:40:10,759 - lib.is_simulation - INFO - avg_failure_rate = 0.016272
+2026-12-04 22:40:10,759 - lib.is_simulation - INFO - avg_repair_rate = 0.094992
+2026-12-04 22:40:44,973 - lib.is_simulation - INFO - avg_failure_rate = 0.016857
+2026-12-04 22:40:44,973 - lib.is_simulation - INFO - avg_repair_rate = 0.095082
+2026-12-04 22:40:45,359 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 78, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:40:51,578 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 78, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:41:17,255 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 79, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:41:28,127 - lib.is_simulation - INFO - avg_failure_rate = 0.016982
+2026-12-04 22:41:28,128 - lib.is_simulation - INFO - avg_repair_rate = 0.095605
+2026-12-04 22:41:58,427 - lib.is_simulation - INFO - avg_failure_rate = 0.016015
+2026-12-04 22:41:58,482 - lib.is_simulation - INFO - avg_repair_rate = 0.095670
+2026-12-04 22:42:01,583 - lib.is_simulation - INFO - avg_failure_rate = 0.016646
+2026-12-04 22:42:01,583 - lib.is_simulation - INFO - avg_repair_rate = 0.093960
+2026-12-04 22:42:09,158 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 81, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:42:29,447 - lib.is_simulation - INFO - avg_failure_rate = 0.016107
+2026-12-04 22:42:29,448 - lib.is_simulation - INFO - avg_repair_rate = 0.095039
+2026-12-04 22:42:34,830 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 79, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:42:36,387 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 79, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:43:10,041 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 80, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:43:22,461 - lib.is_simulation - INFO - avg_failure_rate = 0.015396
+2026-12-04 22:43:22,461 - lib.is_simulation - INFO - avg_repair_rate = 0.095920
+2026-12-04 22:43:34,300 - lib.is_simulation - INFO - avg_failure_rate = 0.015552
+2026-12-04 22:43:34,300 - lib.is_simulation - INFO - avg_repair_rate = 0.095578
+2026-12-04 22:44:03,239 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 80, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:44:06,069 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 82, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:44:19,667 - lib.is_simulation - INFO - avg_failure_rate = 0.015681
+2026-12-04 22:44:19,667 - lib.is_simulation - INFO - avg_repair_rate = 0.095423
+2026-12-04 22:44:27,271 - lib.is_simulation - INFO - avg_failure_rate = 0.015330
+2026-12-04 22:44:27,271 - lib.is_simulation - INFO - avg_repair_rate = 0.096182
+2026-12-04 22:44:50,522 - lib.is_simulation - INFO - avg_failure_rate = 0.015410
+2026-12-04 22:44:50,522 - lib.is_simulation - INFO - avg_repair_rate = 0.096193
+2026-12-04 22:44:51,005 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 81, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:45:09,450 - lib.is_simulation - INFO - avg_failure_rate = 0.017164
+2026-12-04 22:45:09,451 - lib.is_simulation - INFO - avg_repair_rate = 0.094616
+2026-12-04 22:45:11,943 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 80, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:45:23,256 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 81, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:45:32,477 - lib.is_simulation - INFO - avg_failure_rate = 0.016414
+2026-12-04 22:45:32,478 - lib.is_simulation - INFO - avg_repair_rate = 0.094807
+2026-12-04 22:45:40,371 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 83, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:46:07,948 - lib.is_simulation - INFO - avg_failure_rate = 0.014569
+2026-12-04 22:46:07,948 - lib.is_simulation - INFO - avg_repair_rate = 0.094945
+2026-12-04 22:46:21,781 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 82, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:46:42,991 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 81, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:47:17,831 - lib.is_simulation - INFO - avg_failure_rate = 0.017449
+2026-12-04 22:47:17,831 - lib.is_simulation - INFO - avg_repair_rate = 0.095657
+2026-12-04 22:47:21,014 - lib.is_simulation - INFO - avg_failure_rate = 0.015202
+2026-12-04 22:47:21,014 - lib.is_simulation - INFO - avg_repair_rate = 0.095461
+2026-12-04 22:47:27,419 - lib.is_simulation - INFO - avg_failure_rate = 0.015433
+2026-12-04 22:47:27,419 - lib.is_simulation - INFO - avg_repair_rate = 0.095563
+2026-12-04 22:47:59,084 - lib.is_simulation - INFO - avg_failure_rate = 0.015749
+2026-12-04 22:47:59,085 - lib.is_simulation - INFO - avg_repair_rate = 0.094950
+2026-12-04 22:48:10,487 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 83, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:48:11,956 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 82, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:48:13,302 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 84, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:48:29,916 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 82, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:49:17,779 - lib.is_simulation - INFO - avg_failure_rate = 0.015278
+2026-12-04 22:49:17,779 - lib.is_simulation - INFO - avg_repair_rate = 0.094906
+2026-12-04 22:49:32,761 - lib.is_simulation - INFO - avg_failure_rate = 0.015667
+2026-12-04 22:49:32,761 - lib.is_simulation - INFO - avg_repair_rate = 0.095558
+2026-12-04 22:49:57,426 - lib.is_simulation - INFO - avg_failure_rate = 0.016810
+2026-12-04 22:49:57,439 - lib.is_simulation - INFO - avg_repair_rate = 0.095427
+2026-12-04 22:50:18,817 - lib.is_simulation - INFO - avg_failure_rate = 0.017053
+2026-12-04 22:50:18,831 - lib.is_simulation - INFO - avg_repair_rate = 0.094891
+2026-12-04 22:50:25,339 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 83, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:50:32,383 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 84, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:50:45,067 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 85, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:51:16,409 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 83, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:51:20,358 - lib.is_simulation - INFO - avg_failure_rate = 0.015837
+2026-12-04 22:51:20,358 - lib.is_simulation - INFO - avg_repair_rate = 0.094258
+2026-12-04 22:51:26,181 - lib.is_simulation - INFO - avg_failure_rate = 0.016795
+2026-12-04 22:51:26,181 - lib.is_simulation - INFO - avg_repair_rate = 0.095748
+2026-12-04 22:52:09,328 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 85, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:52:22,595 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 84, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:52:24,435 - lib.is_simulation - INFO - avg_failure_rate = 0.016130
+2026-12-04 22:52:24,447 - lib.is_simulation - INFO - avg_repair_rate = 0.095726
+2026-12-04 22:53:25,991 - lib.is_simulation - INFO - avg_failure_rate = 0.016419
+2026-12-04 22:53:25,994 - lib.is_simulation - INFO - avg_repair_rate = 0.095319
+2026-12-04 22:53:31,401 - lib.is_simulation - INFO - avg_failure_rate = 0.017017
+2026-12-04 22:53:31,600 - lib.is_simulation - INFO - avg_repair_rate = 0.096387
+2026-12-04 22:53:36,723 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 86, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:53:42,572 - lib.is_simulation - INFO - avg_failure_rate = 0.017268
+2026-12-04 22:53:42,603 - lib.is_simulation - INFO - avg_repair_rate = 0.095767
+2026-12-04 22:54:07,560 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 84, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:54:20,308 - lib.is_simulation - INFO - avg_failure_rate = 0.017176
+2026-12-04 22:54:20,308 - lib.is_simulation - INFO - avg_repair_rate = 0.096175
+2026-12-04 22:54:31,548 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 86, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:54:38,508 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 85, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:54:59,518 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 87, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:55:21,377 - lib.is_simulation - INFO - avg_failure_rate = 0.017348
+2026-12-04 22:55:21,378 - lib.is_simulation - INFO - avg_repair_rate = 0.095546
+2026-12-04 22:56:09,377 - lib.is_simulation - INFO - avg_failure_rate = 0.015963
+2026-12-04 22:56:09,377 - lib.is_simulation - INFO - avg_repair_rate = 0.095820
+2026-12-04 22:56:11,092 - lib.is_simulation - INFO - avg_failure_rate = 0.015435
+2026-12-04 22:56:11,093 - lib.is_simulation - INFO - avg_repair_rate = 0.095352
+2026-12-04 22:56:16,571 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 85, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:56:41,901 - lib.is_simulation - INFO - avg_failure_rate = 0.016529
+2026-12-04 22:56:41,954 - lib.is_simulation - INFO - avg_repair_rate = 0.095854
+2026-12-04 22:56:46,463 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 87, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:56:57,556 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 88, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:57:12,530 - lib.is_simulation - INFO - avg_failure_rate = 0.015918
+2026-12-04 22:57:12,530 - lib.is_simulation - INFO - avg_repair_rate = 0.095585
+2026-12-04 22:57:25,078 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 86, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:57:35,517 - lib.is_simulation - INFO - avg_failure_rate = 0.016455
+2026-12-04 22:57:35,517 - lib.is_simulation - INFO - avg_repair_rate = 0.094670
+2026-12-04 22:57:45,551 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 86, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:58:06,692 - lib.is_simulation - INFO - avg_failure_rate = 0.016314
+2026-12-04 22:58:07,356 - lib.is_simulation - INFO - avg_repair_rate = 0.095457
+2026-12-04 22:58:09,722 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 88, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:58:55,161 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 89, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 22:59:17,585 - lib.is_simulation - INFO - avg_failure_rate = 0.016165
+2026-12-04 22:59:17,585 - lib.is_simulation - INFO - avg_repair_rate = 0.095408
+2026-12-04 22:59:24,589 - lib.is_simulation - INFO - avg_failure_rate = 0.016031
+2026-12-04 22:59:24,589 - lib.is_simulation - INFO - avg_repair_rate = 0.095275
+2026-12-04 23:00:01,467 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 87, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:00:01,560 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 87, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:00:07,523 - lib.is_simulation - INFO - avg_failure_rate = 0.016401
+2026-12-04 23:00:07,524 - lib.is_simulation - INFO - avg_repair_rate = 0.095320
+2026-12-04 23:00:28,721 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 89, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:00:39,362 - lib.is_simulation - INFO - avg_failure_rate = 0.015767
+2026-12-04 23:00:39,362 - lib.is_simulation - INFO - avg_repair_rate = 0.095230
+2026-12-04 23:01:16,302 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 90, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:01:31,083 - lib.is_simulation - INFO - avg_failure_rate = 0.015510
+2026-12-04 23:01:31,083 - lib.is_simulation - INFO - avg_repair_rate = 0.095597
+2026-12-04 23:01:50,082 - lib.is_simulation - INFO - avg_failure_rate = 0.016835
+2026-12-04 23:01:50,083 - lib.is_simulation - INFO - avg_repair_rate = 0.095466
+2026-12-04 23:01:56,919 - lib.is_simulation - INFO - avg_failure_rate = 0.016257
+2026-12-04 23:01:56,920 - lib.is_simulation - INFO - avg_repair_rate = 0.094730
+2026-12-04 23:02:11,276 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 88, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:02:26,536 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 88, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:02:33,575 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 90, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:03:10,382 - lib.is_simulation - INFO - avg_failure_rate = 0.015828
+2026-12-04 23:03:11,351 - lib.is_simulation - INFO - avg_repair_rate = 0.095203
+2026-12-04 23:03:30,592 - lib.is_simulation - INFO - avg_failure_rate = 0.016040
+2026-12-04 23:03:30,592 - lib.is_simulation - INFO - avg_repair_rate = 0.095952
+2026-12-04 23:03:37,866 - lib.is_simulation - INFO - avg_failure_rate = 0.017345
+2026-12-04 23:03:37,866 - lib.is_simulation - INFO - avg_repair_rate = 0.095238
+2026-12-04 23:03:52,614 - lib.is_simulation - INFO - avg_failure_rate = 0.017059
+2026-12-04 23:03:52,615 - lib.is_simulation - INFO - avg_repair_rate = 0.095185
+2026-12-04 23:03:55,879 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 89, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:03:58,901 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 91, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:04:27,489 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 89, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:04:27,908 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 91, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:04:55,142 - lib.is_simulation - INFO - avg_failure_rate = 0.017083
+2026-12-04 23:04:55,143 - lib.is_simulation - INFO - avg_repair_rate = 0.095820
+2026-12-04 23:05:24,587 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 92, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:05:40,628 - lib.is_simulation - INFO - avg_failure_rate = 0.017354
+2026-12-04 23:05:40,628 - lib.is_simulation - INFO - avg_repair_rate = 0.095726
+2026-12-04 23:05:45,091 - lib.is_simulation - INFO - avg_failure_rate = 0.016493
+2026-12-04 23:05:45,091 - lib.is_simulation - INFO - avg_repair_rate = 0.095538
+2026-12-04 23:06:17,981 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 90, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:06:26,521 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 92, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:06:47,964 - lib.is_simulation - INFO - avg_failure_rate = 0.016833
+2026-12-04 23:06:47,964 - lib.is_simulation - INFO - avg_repair_rate = 0.094920
+2026-12-04 23:06:50,038 - lib.is_simulation - INFO - avg_failure_rate = 0.016938
+2026-12-04 23:06:50,038 - lib.is_simulation - INFO - avg_repair_rate = 0.095778
+2026-12-04 23:07:17,352 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 90, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:07:21,991 - lib.is_simulation - INFO - avg_failure_rate = 0.015563
+2026-12-04 23:07:21,991 - lib.is_simulation - INFO - avg_repair_rate = 0.095469
+2026-12-04 23:07:25,034 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 93, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:07:26,524 - lib.is_simulation - INFO - avg_failure_rate = 0.016299
+2026-12-04 23:07:26,524 - lib.is_simulation - INFO - avg_repair_rate = 0.095546
+2026-12-04 23:07:56,393 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 91, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:08:00,856 - lib.is_simulation - INFO - avg_failure_rate = 0.015288
+2026-12-04 23:08:00,856 - lib.is_simulation - INFO - avg_repair_rate = 0.094871
+2026-12-04 23:08:09,036 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 93, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:08:37,086 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 94, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:09:03,518 - lib.is_simulation - INFO - avg_failure_rate = 0.016743
+2026-12-04 23:09:03,519 - lib.is_simulation - INFO - avg_repair_rate = 0.094929
+2026-12-04 23:09:33,744 - lib.is_simulation - INFO - avg_failure_rate = 0.016829
+2026-12-04 23:09:33,744 - lib.is_simulation - INFO - avg_repair_rate = 0.095473
+2026-12-04 23:09:40,557 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 92, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:09:47,094 - lib.is_simulation - INFO - avg_failure_rate = 0.015310
+2026-12-04 23:09:47,094 - lib.is_simulation - INFO - avg_repair_rate = 0.094759
+2026-12-04 23:10:05,680 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 91, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:10:24,948 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 95, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:10:29,418 - lib.is_simulation - INFO - avg_failure_rate = 0.016468
+2026-12-04 23:10:29,418 - lib.is_simulation - INFO - avg_repair_rate = 0.095211
+2026-12-04 23:11:11,934 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 94, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:11:28,891 - lib.is_simulation - INFO - avg_failure_rate = 0.015719
+2026-12-04 23:11:28,892 - lib.is_simulation - INFO - avg_repair_rate = 0.094650
+2026-12-04 23:11:32,221 - lib.is_simulation - INFO - avg_failure_rate = 0.016316
+2026-12-04 23:11:32,221 - lib.is_simulation - INFO - avg_repair_rate = 0.095056
+2026-12-04 23:11:44,858 - lib.is_simulation - INFO - avg_failure_rate = 0.016588
+2026-12-04 23:11:44,858 - lib.is_simulation - INFO - avg_repair_rate = 0.095641
+2026-12-04 23:12:02,982 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 96, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:12:08,787 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 92, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:12:13,714 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 93, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:12:44,224 - lib.is_simulation - INFO - avg_failure_rate = 0.017137
+2026-12-04 23:12:44,225 - lib.is_simulation - INFO - avg_repair_rate = 0.095684
+2026-12-04 23:13:03,231 - lib.is_simulation - INFO - avg_failure_rate = 0.017096
+2026-12-04 23:13:04,820 - lib.is_simulation - INFO - avg_repair_rate = 0.094846
+2026-12-04 23:13:09,860 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 95, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:13:20,667 - lib.is_simulation - INFO - avg_failure_rate = 0.015683
+2026-12-04 23:13:20,667 - lib.is_simulation - INFO - avg_repair_rate = 0.095145
+2026-12-04 23:13:25,304 - lib.is_simulation - INFO - avg_failure_rate = 0.016222
+2026-12-04 23:13:25,304 - lib.is_simulation - INFO - avg_repair_rate = 0.095231
+2026-12-04 23:13:33,722 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 97, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:13:56,201 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 94, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:14:03,878 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 93, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:14:23,034 - lib.is_simulation - INFO - avg_failure_rate = 0.015646
+2026-12-04 23:14:23,034 - lib.is_simulation - INFO - avg_repair_rate = 0.095293
+2026-12-04 23:14:38,562 - lib.is_simulation - INFO - avg_failure_rate = 0.017482
+2026-12-04 23:14:38,562 - lib.is_simulation - INFO - avg_repair_rate = 0.095295
+2026-12-04 23:14:59,292 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 96, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:15:11,929 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 98, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:15:16,828 - lib.is_simulation - INFO - avg_failure_rate = 0.016706
+2026-12-04 23:15:16,828 - lib.is_simulation - INFO - avg_repair_rate = 0.095273
+2026-12-04 23:15:53,784 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 94, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:16:10,979 - lib.is_simulation - INFO - avg_failure_rate = 0.016021
+2026-12-04 23:16:10,979 - lib.is_simulation - INFO - avg_repair_rate = 0.094764
+2026-12-04 23:16:36,461 - lib.is_simulation - INFO - avg_failure_rate = 0.015820
+2026-12-04 23:16:36,461 - lib.is_simulation - INFO - avg_repair_rate = 0.095348
+2026-12-04 23:16:38,442 - lib.is_simulation - INFO - avg_failure_rate = 0.017340
+2026-12-04 23:16:38,442 - lib.is_simulation - INFO - avg_repair_rate = 0.094693
+2026-12-04 23:16:51,713 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 97, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:17:04,768 - lib.is_simulation - INFO - avg_failure_rate = 0.016388
+2026-12-04 23:17:04,768 - lib.is_simulation - INFO - avg_repair_rate = 0.094914
+2026-12-04 23:17:06,252 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 95, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:17:12,555 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 95, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:17:37,493 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 99, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:18:21,009 - lib.is_simulation - INFO - avg_failure_rate = 0.015278
+2026-12-04 23:18:21,009 - lib.is_simulation - INFO - avg_repair_rate = 0.095440
+2026-12-04 23:18:25,167 - lib.is_simulation - INFO - avg_failure_rate = 0.015986
+2026-12-04 23:18:25,167 - lib.is_simulation - INFO - avg_repair_rate = 0.095704
+2026-12-04 23:18:40,849 - lib.is_simulation - INFO - avg_failure_rate = 0.017532
+2026-12-04 23:18:40,850 - lib.is_simulation - INFO - avg_repair_rate = 0.095436
+2026-12-04 23:18:51,623 - lib.is_simulation - INFO - avg_failure_rate = 0.016870
+2026-12-04 23:18:51,624 - lib.is_simulation - INFO - avg_repair_rate = 0.095733
+2026-12-04 23:18:57,433 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 96, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:18:57,985 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 96, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:19:07,015 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 98, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:19:51,710 - lib.is_simulation - INFO - avg_failure_rate = 0.015472
+2026-12-04 23:19:51,710 - lib.is_simulation - INFO - avg_repair_rate = 0.095541
+2026-12-04 23:20:03,206 - lib.is_simulation - INFO - avg_failure_rate = 0.017613
+2026-12-04 23:20:03,206 - lib.is_simulation - INFO - avg_repair_rate = 0.095332
+2026-12-04 23:20:18,322 - lib.is_simulation - INFO - avg_failure_rate = 0.015827
+2026-12-04 23:20:18,322 - lib.is_simulation - INFO - avg_repair_rate = 0.095231
+2026-12-04 23:20:19,629 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 97, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:20:32,739 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 97, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:20:48,576 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 99, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:21:13,487 - lib.is_simulation - INFO - avg_failure_rate = 0.016660
+2026-12-04 23:21:13,488 - lib.is_simulation - INFO - avg_repair_rate = 0.095745
+2026-12-04 23:21:43,469 - lib.is_simulation - INFO - avg_failure_rate = 0.016633
+2026-12-04 23:21:43,469 - lib.is_simulation - INFO - avg_repair_rate = 0.094784
+2026-12-04 23:21:43,535 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 98, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:22:21,862 - lib.is_simulation - INFO - avg_failure_rate = 0.016024
+2026-12-04 23:22:21,862 - lib.is_simulation - INFO - avg_repair_rate = 0.095589
+2026-12-04 23:22:45,703 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 98, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:23:22,452 - lib.is_simulation - INFO - avg_failure_rate = 0.015571
+2026-12-04 23:23:22,452 - lib.is_simulation - INFO - avg_repair_rate = 0.095639
+2026-12-04 23:23:50,700 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 99, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:23:55,857 - lib.is_simulation - INFO - avg_failure_rate = 0.016288
+2026-12-04 23:23:55,857 - lib.is_simulation - INFO - avg_repair_rate = 0.095176
+2026-12-04 23:24:22,868 - lib.is_simulation - INFO - UnifBFBSimulator: begin an iteration 99, num_failed_disks = 0, avail_cross_rack_bwth = 125
+2026-12-04 23:24:37,774 - lib.is_simulation - INFO - avg_failure_rate = 0.015458
+2026-12-04 23:24:37,775 - lib.is_simulation - INFO - avg_repair_rate = 0.094934
+2026-12-04 23:25:09,836 - lib.is_simulation - INFO - avg_failure_rate = 0.015971
+2026-12-04 23:25:09,837 - lib.is_simulation - INFO - avg_repair_rate = 0.094911
+(0.0005209007594947921, '(2, 8, 0, 0)')
+(1.1912404022528116e-05, '(2, 8, 0, 0)')
+(3.593580125926105e-06, '(1, 4, 0, 0)')
+(0.014826533582795629, '(1, 4, 0, 0)')
+(0.00010348652904715077, '(1, 4, 0, 0)')
+(0.00019945415430588765, '(2, 8, 0, 0)')
+(2.990308948331995e-05, '(1, 4, 0, 0)')
+(0.0002906158050033011, '(1, 4, 0, 0)')
+(0.009303239312130784, '(1, 4, 0, 0)')
+(0.009762333326019928, '(2, 8, 0, 0)')
+(8.453780849159229e-05, '(1, 4, 0, 0)')
+(0.0011890523493168735, '(1, 4, 0, 0)')
+(7.90939368504905e-06, '(1, 4, 0, 0)')
+(0.010916965504857677, '(1, 4, 0, 0)')
+(2.4138838700010704e-07, '(1, 4, 0, 0)')
+(0.001821467582999396, '(1, 4, 0, 0)')
+(0.0024554911865080375, '(1, 4, 0, 0)')
+(9.163492007921267e-06, '(1, 4, 0, 0)')
+(0.000659515202776044, '(1, 4, 0, 0)')
+(0.00014778933217667717, '(1, 4, 0, 0)')
+(1.537939557961952e-05, '(1, 4, 0, 0)')
+(0.004235593194393598, '(1, 4, 0, 0)')
+(0.0002303728823029293, '(1, 4, 0, 0)')
+(0.000583568291657024, '(1, 4, 0, 0)')
+(0.0018403891002492163, '(2, 8, 0, 0)')
+(0.0008209363883046977, '(1, 4, 0, 0)')
+(0.0005517087024780295, '(2, 8, 0, 0)')
+(0.012797138825923348, '(1, 4, 0, 0)')
+(0.0038894811505094545, '(1, 4, 0, 0)')
+(0.002132625863297777, '(1, 4, 0, 0)')
+(0.0006971993275710141, '(1, 4, 0, 0)')
+(0.012698313660852988, '(1, 4, 0, 0)')
+(5.328736378904169e-07, '(1, 4, 0, 0)')
+(0.005152406109365997, '(1, 4, 0, 0)')
+(4.131952611386461e-05, '(1, 4, 0, 0)')
+(0.0065652222638983414, '(1, 4, 0, 0)')
+(0.00229949074757839, '(1, 4, 0, 0)')
+(2.7500356454815735e-05, '(1, 4, 0, 0)')
+(4.391694740489502e-05, '(1, 4, 0, 0)')
+(3.3205253997069604e-05, '(2, 8, 0, 0)')
+(0.00015388404116919104, '(1, 4, 0, 0)')
+(8.685640521102814e-05, '(1, 4, 0, 0)')
+(0.0007249338351340378, '(1, 4, 0, 0)')
+(0.0003803779945112798, '(1, 4, 0, 0)')
+(0.0015739467845749056, '(1, 4, 0, 0)')
+(0.00021769511914086274, '(1, 4, 0, 0)')
+(0.00013014818907898098, '(1, 4, 0, 0)')
+(0.02659257461868539, '(1, 4, 0, 0)')
+(2.0403253969475185e-05, '(1, 4, 0, 0)')
+(0.0047940732525353575, '(1, 4, 0, 0)')
+(1, '(2, 8, 0, 0)')
+(1.4614157277660145e-05, '(1, 4, 0, 0)')
+(0.006025624415791904, '(2, 8, 0, 0)')
+(0.0025333997311557136, '(2, 8, 0, 0)')
+(0.0030998643674963436, '(2, 8, 0, 0)')
+(0.003296849914209111, '(1, 4, 0, 0)')
+(7.566226869193643e-05, '(2, 8, 0, 0)')
+(0.5580076668686635, '(1, 4, 0, 0)')
+(7.826298868607721e-05, '(2, 8, 0, 0)')
+(6.933736533783689e-05, '(1, 4, 0, 0)')
+(1.5674682891572734e-06, '(2, 8, 0, 0)')
+(0.0004062592182682996, '(1, 4, 0, 0)')
+(0.0045413308164765935, '(1, 4, 0, 0)')
+(0.0007298512740138086, '(1, 4, 0, 0)')
+(6.212655343670978e-05, '(1, 4, 0, 0)')
+(0.0007131865895429452, '(1, 4, 0, 0)')
+(0.002306726782464802, '(1, 4, 0, 0)')
+(4.610080089787277e-05, '(1, 4, 0, 0)')
+(4.330635725635594e-05, '(1, 4, 0, 0)')
+(0.0028709521512916337, '(2, 8, 0, 0)')
+(0.0009265935483017231, '(2, 8, 0, 0)')
+(0.00011096131448868555, '(2, 8, 0, 0)')
+(5.899020486031109e-05, '(1, 4, 0, 0)')
+(0.010975872449789537, '(1, 4, 0, 0)')
+(2.2428618996607978e-05, '(1, 4, 0, 0)')
+(5.3943278773833426e-05, '(1, 4, 0, 0)')
+(0.0012821580368873732, '(1, 4, 0, 0)')
+(0.00018951657955589544, '(1, 4, 0, 0)')
+(3.0496639584836357e-05, '(2, 8, 0, 0)')
+(0.007701799028481364, '(1, 4, 0, 0)')
+(0.00037594295610961687, '(1, 4, 0, 0)')
+(5.487195894199859e-06, '(1, 4, 0, 0)')
+(0.0012378402182124605, '(1, 4, 0, 0)')
+(0.0003699140366197784, '(1, 4, 0, 0)')
+(0.006489322842486249, '(1, 4, 0, 0)')
+(0.0008469964325345717, '(1, 4, 0, 0)')
+(0.00016953288536715095, '(1, 4, 0, 0)')
+(0.0008163100701378508, '(1, 4, 0, 0)')
+(1.1509735186667196e-05, '(1, 4, 0, 0)')
+(0.011606191023736008, '(1, 4, 0, 0)')
+(0.0011410954638405974, '(1, 4, 0, 0)')
+(0.0004130605613842939, '(1, 4, 0, 0)')
+(0.0001302827997625652, '(1, 4, 0, 0)')
+(0.004797908717751295, '(1, 4, 0, 0)')
+(0.011174068750159132, '(1, 4, 0, 0)')
+(0.0026556648650545222, '(1, 4, 0, 0)')
+(3.322536517010714e-05, '(1, 4, 0, 0)')
+(0.0013690302777128076, '(1, 4, 0, 0)')
+(0.0016796502961041258, '(1, 4, 0, 0)')
+(0.0005814677428371834, '(2, 8, 0, 0)')
+(0.00024243690635626685, '(1, 4, 0, 0)')
+(0.00010740650085954711, '(1, 4, 0, 0)')
+(0.0018793029186115885, '(1, 4, 0, 0)')
+(9.610365723163899e-06, '(2, 8, 0, 0)')
+(2.0628461361165297e-06, '(1, 4, 0, 0)')
+(0.0007923699732942726, '(2, 8, 0, 0)')
+(1.875688185578251e-06, '(1, 4, 0, 0)')
+(4.619954470668076e-07, '(1, 4, 0, 0)')
+(0.00043756088920500057, '(2, 8, 0, 0)')
+(2.1853337281112926e-05, '(1, 4, 0, 0)')
+(0.001773760976300292, '(1, 4, 0, 0)')
+(0.01764487480211476, '(1, 4, 0, 0)')
+(1.7296527094881866e-05, '(2, 8, 0, 0)')
+(7.070288682670066e-05, '(1, 4, 0, 0)')
+(0.0007296535433120907, '(1, 4, 0, 0)')
+(2.82035617121085e-05, '(1, 4, 0, 0)')
+(7.563615901600182e-06, '(1, 4, 0, 0)')
+(0.01463099528133611, '(1, 4, 0, 0)')
+(6.533048342920354e-05, '(1, 4, 0, 0)')
+(0.003301471401806777, '(1, 4, 0, 0)')
+(0.000672813458214893, '(1, 4, 0, 0)')
+(0.00016004406945627664, '(1, 4, 0, 0)')
+(0.007130778707588934, '(1, 4, 0, 0)')
+(8.355432604678478e-06, '(1, 4, 0, 0)')
+(0.01748069552526154, '(1, 4, 0, 0)')
+(0.00021505183451417013, '(2, 8, 0, 0)')
+(0.0023782216350632514, '(1, 4, 0, 0)')
+(0.015599745914007744, '(1, 4, 0, 0)')
+(9.593568051911305e-06, '(2, 8, 0, 0)')
+(0.00042904793745935385, '(2, 8, 0, 0)')
+(1, '(1, 4, 0, 0)')
+(0.03513729216197358, '(1, 4, 0, 0)')
+(0.005212899913316867, '(1, 4, 0, 0)')
+(0.0059261813031181625, '(1, 4, 0, 0)')
+(0.00012836614607895618, '(1, 4, 0, 0)')
+(1.1552803453987766e-05, '(1, 4, 0, 0)')
+(0.004097381915323954, '(1, 4, 0, 0)')
+(0.0007329972586951022, '(2, 8, 0, 0)')
+(0.03138925227959831, '(1, 4, 0, 0)')
+(0.003361839340996597, '(1, 4, 0, 0)')
+(0.011871549046944353, '(1, 4, 0, 0)')
+(0.001978352888704831, '(2, 8, 0, 0)')
+(3.670022645309925e-06, '(1, 4, 0, 0)')
+(3.773013952106572e-06, '(1, 4, 0, 0)')
+(0.0035389595815421035, '(1, 4, 0, 0)')
+(9.408135030937583e-06, '(1, 4, 0, 0)')
+(0.014960628143865928, '(1, 4, 0, 0)')
+(2.131198346615113e-05, '(1, 4, 0, 0)')
+(0.11430500255551868, '(1, 4, 0, 0)')
+(0.0017427456240081867, '(1, 4, 0, 0)')
+(0.06896459364764156, '(1, 4, 0, 0)')
+(2.5873454383121477e-07, '(1, 4, 0, 0)')
+(0.02253171136794161, '(1, 4, 0, 0)')
+(8.033765204027793e-07, '(1, 4, 0, 0)')
+(1.0177829670673644e-05, '(1, 4, 0, 0)')
+(0.00023013706702640336, '(1, 4, 0, 0)')
+(0.0024036753240707287, '(1, 4, 0, 0)')
+(1.4486182839048668e-05, '(1, 4, 0, 0)')
+(2.2744161040800698e-05, '(3, 12, 0, 0)')
+(0.04209803503349537, '(1, 4, 0, 0)')
+(0.01408860681116809, '(1, 4, 0, 0)')
+(1, '(1, 4, 0, 0)')
+(1.7915920900412466e-05, '(3, 12, 0, 0)')
+(0.004481912505919284, '(1, 4, 0, 0)')
+(0.00018443954265997837, '(1, 4, 0, 0)')
+(0.0021603352718468556, '(1, 4, 0, 0)')
+(0.0007248857546080874, '(2, 8, 0, 0)')
+(0.0003118285091171056, '(2, 8, 0, 0)')
+(0.00038087354085184356, '(1, 4, 0, 0)')
+(9.324123210333637e-05, '(1, 4, 0, 0)')
+(2.450763380307301e-06, '(1, 4, 0, 0)')
+(0.0027762532888478586, '(1, 4, 0, 0)')
+(0.031419059801640586, '(1, 4, 0, 0)')
+(1.547923496606352e-05, '(1, 4, 0, 0)')
+(0.0011730533791943806, '(2, 8, 0, 0)')
+(0.043650962025153464, '(1, 4, 0, 0)')
+(3.5206928918456405e-05, '(1, 4, 0, 0)')
+(0.0002475752008707823, '(1, 4, 0, 0)')
+(0.006816253107485139, '(1, 4, 0, 0)')
+(0.0027046875518358052, '(1, 4, 0, 0)')
+(0.0009688954212112644, '(1, 4, 0, 0)')
+(0.0004780570801461648, '(1, 4, 0, 0)')
+(0.001604708029706633, '(2, 8, 0, 0)')
+(0.004927813232911942, '(1, 4, 0, 0)')
+(0.009286485838946345, '(1, 4, 0, 0)')
+(0.015687173293035286, '(1, 4, 0, 0)')
+(1.2862431050625916e-05, '(1, 4, 0, 0)')
+(0.29081508630872743, '(1, 4, 0, 0)')
+(0.00039880338261270143, '(1, 4, 0, 0)')
+(0.20090358601220804, '(1, 4, 0, 0)')
+(0.001293556547462655, '(1, 4, 0, 0)')
+(0.0018076567404810419, '(1, 4, 0, 0)')
+(0.0018139558461970546, '(1, 4, 0, 0)')
+(0.14867437093970096, '(1, 4, 0, 0)')
+(0.01644864149912807, '(1, 4, 0, 0)')
+(5.284735819164362e-07, '(1, 4, 0, 0)')
+(0.00027140280271409925, '(1, 4, 0, 0)')
+(0.019018984372954694, '(1, 4, 0, 0)')
+(4.286471408618074e-06, '(2, 8, 0, 0)')
+(0.0023190728939655944, '(1, 4, 0, 0)')
+(0.0040567739346599, '(1, 4, 0, 0)')
+(2.977427294518868e-06, '(1, 4, 0, 0)')
+(1, '(1, 4, 0, 0)')
+(0.04983645343887686, '(1, 4, 0, 0)')
+(0.0032416689824690185, '(1, 4, 0, 0)')
+(0.024438618555145352, '(1, 4, 0, 0)')
+(0.006768421915070495, '(3, 12, 0, 0)')
+(1.7446148385449556e-06, '(1, 4, 0, 0)')
+(6.405994790910952e-06, '(1, 4, 0, 0)')
+(7.561159216823837e-05, '(1, 4, 0, 0)')
+(0.006789930562260112, '(1, 4, 0, 0)')
+(1.1717798566398836e-05, '(1, 4, 0, 0)')
+(0.09894924220406774, '(1, 4, 0, 0)')
+(0.009484436912945786, '(2, 8, 0, 0)')
+(0.015716750062299917, '(2, 8, 0, 0)')
+(0.00026508906491453494, '(1, 4, 0, 0)')
+(0.790941112195847, '(1, 4, 0, 0)')
+(0.11429580155220705, '(1, 4, 0, 0)')
+(6.24143542760488e-05, '(1, 4, 0, 0)')
+(0.006838546642987324, '(1, 4, 0, 0)')
+(0.01018423069736896, '(1, 4, 0, 0)')
+(0.0009056706526133223, '(2, 8, 0, 0)')
+(6.242235415536762e-05, '(1, 4, 0, 0)')
+(0.008328151845191348, '(1, 4, 0, 0)')
+(1.4634190204983031e-05, '(2, 8, 0, 0)')
+(2.98852335335259e-06, '(1, 4, 0, 0)')
+(0.0002981178762654585, '(1, 4, 0, 0)')
+(7.507936289591594e-05, '(1, 4, 0, 0)')
+(7.937831247277931e-05, '(1, 4, 0, 0)')
+(0.00037647582346173785, '(1, 4, 0, 0)')
+(0.0007835931209375642, '(1, 4, 0, 0)')
+(0.0016730322929224847, '(1, 4, 0, 0)')
+(0.01472936027955918, '(1, 4, 0, 0)')
+(4.0445884522200564e-05, '(2, 8, 0, 0)')
+(2.308520489794926e-05, '(1, 4, 0, 0)')
+(3.1000254738181474e-06, '(2, 8, 0, 0)')
+(0.0025404949988261077, '(1, 4, 0, 0)')
+(0.0002937559061571873, '(1, 4, 0, 0)')
+(0.003247930641756291, '(1, 4, 0, 0)')
+(0.0003488807242238955, '(1, 4, 0, 0)')
+(2.582173880327222e-07, '(1, 4, 0, 0)')
+(8.734285907826758e-05, '(1, 4, 0, 0)')
+(0.00057584966913043, '(1, 4, 0, 0)')
+(3.201152806524372e-05, '(2, 8, 0, 0)')
+(0.0001183420595668894, '(2, 8, 0, 0)')
+(0.09235078462201464, '(1, 4, 0, 0)')
+(0.00025520386748579843, '(1, 4, 0, 0)')
+(0.00026770678258776064, '(1, 4, 0, 0)')
+(0.0001137137430211633, '(1, 4, 0, 0)')
+(1.7672201786681565e-05, '(1, 4, 0, 0)')
+(0.0017469696742348235, '(1, 4, 0, 0)')
+(0.009950065694655333, '(1, 4, 0, 0)')
+(4.107489238827642e-05, '(1, 4, 0, 0)')
+(0.0002545912494160415, '(1, 4, 0, 0)')
+(9.600821537000755e-05, '(2, 8, 0, 0)')
+(0.005352341235538962, '(1, 4, 0, 0)')
+(6.400631379317266e-05, '(1, 4, 0, 0)')
+(0.33122744872563104, '(1, 4, 0, 0)')
+(1.688458464798643e-05, '(1, 4, 0, 0)')
+(1, '(1, 4, 0, 0)')
+(0.0008165361175040082, '(1, 4, 0, 0)')
+(2.0839315754027486e-05, '(1, 4, 0, 0)')
+(1.8535152433992969e-06, '(1, 4, 0, 0)')
+(8.703116945040916e-05, '(1, 4, 0, 0)')
+(0.002230517796070644, '(1, 4, 0, 0)')
+(0.0057281027904579306, '(2, 8, 0, 0)')
+(4.4167637098785876e-05, '(2, 8, 0, 0)')
+(0.00026013154926808987, '(2, 8, 0, 0)')
+(0.3187722426528702, '(1, 4, 0, 0)')
+(2.435617111370707e-06, '(1, 4, 0, 0)')
+(9.31249544018999e-05, '(1, 4, 0, 0)')
+(0.0008771203163923932, '(1, 4, 0, 0)')
+(0.0037102775429240925, '(1, 4, 0, 0)')
+(0.0002559925979386555, '(1, 4, 0, 0)')
+(4.7738740786620654e-05, '(1, 4, 0, 0)')
+(0.0001775066822384291, '(1, 4, 0, 0)')
+(0.0068457052779876135, '(1, 4, 0, 0)')
+(0.02836725137100315, '(1, 4, 0, 0)')
+(5.574956162596435e-06, '(1, 4, 0, 0)')
+(0.00023782653374584479, '(1, 4, 0, 0)')
+(0.000282910393143019, '(1, 4, 0, 0)')
+(0.02118210753468686, '(1, 4, 0, 0)')
+(4.2898518056110144e-05, '(1, 4, 0, 0)')
+(0.0003676226440384466, '(2, 8, 0, 0)')
+(0.01059058968055865, '(1, 4, 0, 0)')
+(0.06084735953670336, '(1, 4, 0, 0)')
+(0.00048784538965103137, '(2, 8, 0, 0)')
+(0.00032630261818089416, '(1, 4, 0, 0)')
+(0.00012193618698356037, '(1, 4, 0, 0)')
+(0.0005597247587437884, '(2, 8, 0, 0)')
+(0.0007765429720153867, '(1, 4, 0, 0)')
+(0.0035300343288565453, '(1, 4, 0, 0)')
+(0.08249543591672673, '(1, 4, 0, 0)')
+(0.00011907681883137396, '(1, 4, 0, 0)')
+(0.0028606914782950657, '(1, 4, 0, 0)')
+(9.135542873697578e-05, '(1, 4, 0, 0)')
+(4.2728117494561526e-05, '(1, 4, 0, 0)')
+(0.015542026289647626, '(1, 4, 0, 0)')
+(0.01986573147206576, '(1, 4, 0, 0)')
+(0.7512845214326551, '(1, 4, 0, 0)')
+(1.4151430852190168e-06, '(2, 8, 0, 0)')
+(0.00028732222141041725, '(2, 8, 0, 0)')
+(0.0011777895802034192, '(1, 4, 0, 0)')
+(7.761526946306985e-06, '(1, 4, 0, 0)')
+(0.0007927026959411084, '(1, 4, 0, 0)')
+(0.0006579293138995272, '(1, 4, 0, 0)')
+(8.44229008325953e-05, '(1, 4, 0, 0)')
+(0.0010852327951127304, '(1, 4, 0, 0)')
+(0.001588614807943134, '(1, 4, 0, 0)')
+(0.016890744071019335, '(1, 4, 0, 0)')
+(0.0001241293907825813, '(1, 4, 0, 0)')
+(1.3534014292930754e-05, '(1, 4, 0, 0)')
+(0.0033321856522262284, '(1, 4, 0, 0)')
+(0.020871488323884732, '(1, 4, 0, 0)')
+(0.00038009549157913384, '(1, 4, 0, 0)')
+(0.0019207669551647463, '(1, 4, 0, 0)')
+(0.00012999974809360505, '(2, 8, 0, 0)')
+(0.0019955571233180596, '(1, 4, 0, 0)')
+(2.9923295964001114e-05, '(2, 8, 0, 0)')
+(6.357624651427205e-06, '(1, 4, 0, 0)')
+(2.0066207299858937e-05, '(2, 8, 0, 0)')
+(9.581190023460456e-06, '(2, 8, 0, 0)')
+(0.0007034478157952643, '(1, 4, 0, 0)')
+(0.03124411092500421, '(1, 4, 0, 0)')
+(0.0024804981813365276, '(1, 4, 0, 0)')
+(0.07603615751050061, '(1, 4, 0, 0)')
+(1.8518590577439008e-05, '(1, 4, 0, 0)')
+(0.00011075898690189607, '(1, 4, 0, 0)')
+(0.12213305024786601, '(1, 4, 0, 0)')
+(0.012027713166532717, '(1, 4, 0, 0)')
+(0.0005057984010426615, '(1, 4, 0, 0)')
+(0.02343805830506203, '(1, 4, 0, 0)')
+(0.00017428919678126386, '(2, 8, 0, 0)')
+(0.0037082477516242334, '(1, 4, 0, 0)')
+(0.0016331699199689442, '(1, 4, 0, 0)')
+(0.01508978195740958, '(1, 4, 0, 0)')
+(0.00959025124213669, '(1, 4, 0, 0)')
+(0.00018979589236791349, '(1, 4, 0, 0)')
+(0.0013416077348245323, '(3, 12, 0, 0)')
+(0.0003981470669984458, '(1, 4, 0, 0)')
+(1.582526720602877e-06, '(1, 4, 0, 0)')
+(0.018433805010706353, '(1, 4, 0, 0)')
+(0.007329282562363341, '(1, 4, 0, 0)')
+(0.0002818446968527095, '(2, 8, 0, 0)')
+(3.6325719637561885e-05, '(1, 4, 0, 0)')
+(0.1141013933921676, '(1, 4, 0, 0)')
+(0.05080432932406452, '(1, 4, 0, 0)')
+(0.046926998043486295, '(1, 4, 0, 0)')
+(4.2700032944335364e-05, '(1, 4, 0, 0)')
+(0.003504831384485269, '(1, 4, 0, 0)')
+(0.0005110803610762863, '(1, 4, 0, 0)')
+(0.005490042793890166, '(1, 4, 0, 0)')
+(7.473782870997387e-08, '(1, 4, 0, 0)')
+(0.05867442261675268, '(1, 4, 0, 0)')
+(8.468537469104548e-05, '(1, 4, 0, 0)')
+(0.0018286140238071129, '(1, 4, 0, 0)')
+(0.0002393743346495734, '(1, 4, 0, 0)')
+(0.00026261475225723284, '(1, 4, 0, 0)')
+(0.00942920263131789, '(1, 4, 0, 0)')
+(9.001477874462672e-06, '(1, 4, 0, 0)')
+(7.025098877781528e-05, '(1, 4, 0, 0)')
+(0.0001293052257987893, '(1, 4, 0, 0)')
+(0.0002981038556647119, '(1, 4, 0, 0)')
+(0.0014084818261236732, '(1, 4, 0, 0)')
+(0.001394822896157823, '(1, 4, 0, 0)')
+(0.001802343265916785, '(1, 4, 0, 0)')
+(6.4378480500460405e-06, '(1, 4, 0, 0)')
+(0.0017158224473171205, '(1, 4, 0, 0)')
+(6.957099965123627e-05, '(1, 4, 0, 0)')
+(1.798291133127196e-05, '(1, 4, 0, 0)')
+(2.5559959341530424e-05, '(1, 4, 0, 0)')
+(0.0014936632948223838, '(2, 8, 0, 0)')
+(3.066594995669464e-06, '(1, 4, 0, 0)')
+(0.05136820661643605, '(1, 4, 0, 0)')
+(0.0008898568658887313, '(1, 4, 0, 0)')
+(0.2062510160714204, '(2, 8, 0, 0)')
+(0.00238401645912366, '(1, 4, 0, 0)')
+(0.007668276588093242, '(1, 4, 0, 0)')
+(0.015156481860721903, '(2, 8, 0, 0)')
+(0.0008878776444871023, '(1, 4, 0, 0)')
+(9.202367191578984e-05, '(1, 4, 0, 0)')
+(0.3170035505292151, '(1, 4, 0, 0)')
+(0.0001675890650796477, '(1, 4, 0, 0)')
+(0.09624684444580908, '(1, 4, 0, 0)')
+(0.008576497944431818, '(1, 4, 0, 0)')
+(0.007775187657409004, '(1, 4, 0, 0)')
+(6.074739677879147e-05, '(1, 4, 0, 0)')
+(4.5128093934762494e-05, '(1, 4, 0, 0)')
+(0.004811229298952698, '(1, 4, 0, 0)')
+(5.6913454513108745e-05, '(1, 4, 0, 0)')
+(0.0381018842711753, '(1, 4, 0, 0)')
+(0.0009216807549923701, '(1, 4, 0, 0)')
+(0.000696163124966825, '(1, 4, 0, 0)')
+(0.00028329509683408353, '(1, 4, 0, 0)')
+(0.0007711920120142794, '(1, 4, 0, 0)')
+(1.3473618350307035e-05, '(2, 8, 0, 0)')
+(0.0005456023880716672, '(1, 4, 0, 0)')
+(0.001903639816275124, '(1, 4, 0, 0)')
+(0.00036849199702719033, '(2, 8, 0, 0)')
+(0.0005692888766756944, '(1, 4, 0, 0)')
+*************** Result ***************
+num_zeroes = 0
+PDL = 2.869768e-02
+RE = 44.6%
+NOMDL (bytes/byte) = 1.490917e-06
+BR = 0.000000e+00
+Single-chunk repair ratio = 0.000000
+***************************************

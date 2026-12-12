@@ -1,7 +1,7 @@
 #!/bin/bash
 mkdir -p results
 
-SYSTEMS=(4 5 6 7 8 13)
+SYSTEMS=(4 5 6 7 8 14)
 ITERS=360   # divisible by num_processes=4 and works with regular mode
 
 echo "========================================"

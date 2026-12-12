@@ -45,7 +45,7 @@ class Parser:
         self.id_dict = [7, 24, 22, 8, 20, 21, 18, 19, 3, 4, 5, 6, 14, 9, 10, 11, 13, 12, 16, 2, 23, 15]
         self.system_id = self.id_dict[int(trace_id)-1] 
         self.sum_nodes = 0
-        with open('./lib/tracelib/data/trace.csv', 'rb') as csvfile:
+        with open('./lib/tracelib/data/trace.csv','r', newline='') as csvfile:
             tracereader = csv.DictReader(csvfile)
             for row in tracereader:
                 if int(row['System']) == self.system_id:
@@ -94,7 +94,7 @@ class Parser:
                         (int(row['System']), int(row['nodenumz']), start_time, end_time, down_hour, end_period, type))
         self.trace_entry = list(set(self.trace_entry))
         self.trace_entry = sorted(self.trace_entry, key=lambda item: (item[0], item[1], item[2]))
-        print("sum_nodes"), self.sum_nodes
+        print("sum_nodes", self.sum_nodes)
         return None
 
     # category transient failure and permanent failure

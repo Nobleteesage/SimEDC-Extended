@@ -1,24 +1,37 @@
 # SimEDC-Extended
 
+## Relation to the article
+
+This repository accompanies the article "Restoring and Validating the SimEDC Distributed Fault-Tolerant Storage Simulator for Modern Python" (Goriola-Obafemi B.S., Mogilevskaya N.S.). Release v1.0 is the code used in the article.
+
+- Tested on Python 3.13. A Python 3.14 version is planned as a separate later release.
+- Trace IDs 4-8 and 14 (the `-d` values, called "System ID" in Fig. 9 of the original paper) are synthetic traces produced by `generate_traces.py`, converted by `convert_traces.py` and mapped cyclically onto the 1,024 simulated nodes by `fix_traces.py`.
+- The real LANL records are in `SimEDC/lib/tracelib/data/trace.csv`. To use them, delete the synthetic per-node files in `SimEDC/lib/tracelib/` first.
+- Table 3 of the article: run `python3 simedc.py -A unifbfb -f 0.5 -b 0.095 -n 9 -k 6 -t rs -T flat -i 400` and `python3 simedc.py -A unifbfb -f 0.5 -b 0.143 -n 9 -k 6 -t rs -T hie -g 3,3,3 -i 400`.
+- Table 4 and Fig. 2: run `bash run_fig9.sh` (360 iterations per run, takes several hours).
+- Runs use a fixed seed (`rseed_plus = 10`).
+- Result files named `*_d13` are the original S14 runs (trace id 13). The `*_d14` files are the same data re-run as trace id 14 and gave identical results.
+
+
 **Modernising and Extending SimEDC: Reliability Analysis of Erasure-Coded Data Centers Under HDD, SSD, and NVMe Failure Models**
 
 > Goriola-Obafemi Babatunde Sukanmi
-> Department of Applied Mathematics and Computer Science
+> Applied Mathematics and Informatics (Modern Software Development), Southern Federal University
 > Supervisor: Prof. Могилевская H.C | Academic year 2025-2026
 
 ---
 
 ## Overview
 
-This repository extends the SimEDC simulator (Zhang et al., IEEE TPDS 2020)
+This repository extends the SimEDC simulator (Zhang et al., IEEE TPDS 2019)
 with four original contributions:
 
-1. **Python 3.13 modernisation** — Four runtime incompatibilities in
-   lib/state.py are identified, documented, and resolved with a reproducible
+1. **Python 3.13 modernisation** — Five runtime incompatibilities (four in
+   lib/state.py, one in lib/tracelib/trace.py) and two silent failures are identified, documented, and resolved with a reproducible
    patching methodology. See PATCH_NOTES.md.
 
 2. **Synthetic HPC trace generation** — The original LANL failure traces are
-   no longer available at the archive location cited by the original study. This repository provides a synthetic generator
+   no longer reachable at the archive location cited by the original study; the single trace.csv bundled with SimEDC cannot be replayed directly on the default 1,024-node topology. This repository provides a synthetic generator
    parameterised from the statistical models in the original paper, validated
    against the theoretical annual permanent node failure rate of 9.6% (exponential, mean 125 months).
 
@@ -43,7 +56,7 @@ with four original contributions:
   r=5 and r=4 for System 14.
 
 - Flash storage reduces PDL by approximately two orders of magnitude
-  compared to HDD for DRC configurations.
+  compared to HDD for DRC schemes.
 
 - The reliability hierarchy of the original study is preserved under
   flash storage failure distributions.
@@ -66,9 +79,9 @@ python3 simedc.py -n 9 -k 6 -t rs -T flat -i 36
 
 ---
 
-## Simulation Configurations
+## Simulation Schemes
 
-| Config | n | k | r | Type | Flags |
+| Scheme | n | k | r | Type | Flags |
 |--------|---|---|---|------|-------|
 | RS flat | 9 | 6 | 9 | Flat | -t rs -T flat |
 | RS r=5 | 9 | 6 | 5 | Hierarchical | -t rs -T hie -g 2,2,2,2,1 |
@@ -125,16 +138,16 @@ python3 simedc.py -A regular -n 9 -k 6 -t rs -T flat \
 Original SimEDC paper:
 
 ```bibtex
-@article{zhang2020simedc,
+@article{zhang2019simedc,
   author  = {Zhang, Mi and Han, Shujie and Lee, Patrick P. C.},
   title   = {SimEDC: A Simulator for the Reliability Analysis of
              Erasure-Coded Data Centers},
   journal = {IEEE Transactions on Parallel and Distributed Systems},
-  volume  = {31},
-  number  = {4},
-  pages   = {905--918},
-  year    = {2020},
-  doi     = {10.1109/TPDS.2019.2946838}
+  volume  = {30},
+  number  = {12},
+  pages   = {2836--2848},
+  year    = {2019},
+  doi     = {10.1109/TPDS.2019.2921551}
 }
 ```
 

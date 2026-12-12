@@ -13,7 +13,7 @@ SYSTEM_TO_TRACEID = {
     6:  6,
     7:  7,
     8:  8,
-    14: 13,
+    14: 14,
 }
 
 SIMEDC_TOTAL_NODES = 1024  # SimEDC default: 32 racks × 32 nodes
